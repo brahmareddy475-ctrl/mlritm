@@ -1,0 +1,549 @@
+<app-top-content>
+</app-top-content>
+<section>
+  <div class="container">
+    <div class="main_content">
+      <div class="row">
+        <div class="col-md-9">
+          <div class="heading1">
+            <h1>Admission Registration Form</h1>
+          </div>
+          
+          <div class="region region-content"> 
+            <div id="block-system-main" class="block block-system">
+              <div class="content">
+                <div class="col-md-12">
+                  <div *ngIf="status=='success'" class="alert alert-success" role="alert"> {{ message }}
+                  </div>
+                  <div *ngIf="status=='error'" class="alert alert-danger" role="alert"> {{ message }}</div>
+                  <div *ngFor="let error of errors">
+                    <div class="alert alert-danger" role="alert"> {{ error }} </div>
+                  </div>
+                  <!-- <div class="well well bs-component">
+                    <form novalidate class="form-horizontal" (ngSubmit)="registerUser()" [formGroup]="userForm">
+                      <fieldset>
+                         <strong> <span class="spancolor">*</span> Fields are mandatory.</strong>
+                        <div class="row">
+                          <div class="form-group col-md-6">
+                            <label for="name" class="control-label emaillabel">Enquiry For
+                              <span class="spancolor">*</span>
+                            </label>
+                            <div class="emailinput">
+                              <input type="text" class="form-control" id="enquiry_for" name="enquiry_for" placeholder="Enquiry For" formControlName="enquiry_for">
+                              <div *ngIf="enquiry_forControl.dirty && enquiry_forControl.hasError('required')" class="alert alert-danger">Enquiry For is required</div>
+                              <div *ngIf="enquiry_forControl.dirty && enquiry_forControl.hasError('minlength')" class="alert alert-danger">Enquiry For should have at least 5 characters</div>
+                            </div>
+                          </div>
+                          <div class="form-group col-md-6">
+                            <label for="name" class="control-label emaillabel">Full Name
+                              <span class="spancolor">*</span>
+                            </label>
+                            <div class="emailinput">
+                              <input type="text" class="form-control" id="lastname" name="lastname" placeholder="Full Name of the student" formControlName="full_name">
+                              <div *ngIf="nameControl.dirty && nameControl.hasError('required')" class="alert alert-danger">Full Name is required</div>
+                              <div *ngIf="nameControl.dirty && nameControl.hasError('minlength')" class="alert alert-danger">Full Name should have at least 3 characters</div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="row">
+                          <div class="form-group col-md-6">
+                            <label for="email" class=" control-label emaillabel">Email <span class="spancolor">*</span></label>
+                            <div class="emailinput">
+                              <input type="text" class="form-control" id="email" name="email" placeholder="Email of the user" formControlName="email">
+                              <div *ngIf="emailControl.dirty && emailControl.hasError('required')" class="alert alert-danger">Email is required</div>
+                              <div *ngIf="emailControl.dirty && emailControl.hasError('minlength')" class="alert alert-danger">Email should have at least 3 characters</div>
+                              <div *ngIf="emailControl.dirty && emailControl.hasError('invalidEmail')" class="alert alert-danger">Not a valid email</div>
+                            </div>
+                          </div>
+                          <div class="form-group col-md-6">
+                            <label for="name" class="control-label emaillabel">Mobile No
+                              <span class="spancolor">*</span>
+                            </label>
+                            <div class="emailinput">
+                              <input type="text" class="form-control" id="mobile_number" name="mobile_number" placeholder="Mobile Number of the student"
+                                formControlName="mobile_number">
+                              <div *ngIf="phoneControl.dirty && phoneControl.hasError('required')" class="alert alert-danger">Mobile No is required</div>
+                              <div *ngIf="phoneControl.dirty && phoneControl.hasError('minlength')" class="alert alert-danger">Mobile No should have at least 10 characters</div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="row">
+                          <div class="form-group col-md-6">
+                            <label for="name" class="control-label emaillabel">Father Name
+                              <span class="spancolor">*</span>
+                            </label>
+                            <div class="emailinput">
+                              <input type="text" class="form-control" id="father_name" name="father_name" placeholder="Father Name of the student" formControlName="father_name">
+                              <div *ngIf="father_nameControl.dirty && father_nameControl.hasError('required')" class="alert alert-danger">Father Name is required</div>
+                              <div *ngIf="father_nameControl.dirty && father_nameControl.hasError('minlength')" class="alert alert-danger">Father Name should have at least 3 characters</div>
+                            </div>
+                          </div>
+                          <div class="form-group col-md-6">
+                            <div class="col-md-6" style="padding:0px;">
+                              <label for="findus" class=" control-label emaillabel">Qualified Test <span class="spancolor">*</span></label>
+                              <div class="emailinput">
+                                <select class="form-control" formControlName="qulified_test">
+                                  <option value="">Select one</option>
+                                  <option value="AP EAMCET">AP EAMCET</option>
+                                  <option value="TS EAMCET">TS EAMCET</option>
+                                  <option value="OTHER">OTHER</option>
+                                </select>
+                                <div *ngIf="qualified_testControl.dirty && qualified_testControl.hasError('required')" class="alert alert-danger">Qualified Test is required</div>
+                              </div>
+                            </div>
+                            <div class="col-md-6" style="padding:0px;">
+                              <label for="gender" class=" control-label emaillabel">Gender <span class="spancolor">*</span></label>
+                              <div class="emailinput">
+                                <select class="form-control" formControlName="gender">
+                                  <option value="">Select one</option>
+                                  <option value="Male">Male</option>
+                                  <option value="Female">Female</option>
+                                </select>
+                                <div *ngIf="genderControl.dirty && genderControl.hasError('required')" class="alert alert-danger">Gender is required</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="row">
+                          <div class="form-group col-md-6">
+                            <label for="name" class="control-label emaillabel">TS EAMCET Specify Rank Here
+                            </label>
+                            <div class="emailinput">
+                              <input type="text" class="form-control" id="ts_eamcet_specify_rank" name="ts_eamcet_specify_rank" placeholder="TS EAMCET Specify Rank Here"
+                                formControlName="ts_eamcet_specify_rank">
+                              <div *ngIf="ts_eamcet_specify_rank_herControl.dirty && ts_eamcet_specify_rank_herControl.hasError('required')" class="alert alert-danger">Rank is required</div>
+                            </div>
+                          </div>
+
+                          <div class="form-group col-md-6">
+                            <label for="name" class="control-label emaillabel">AP EAMCET Specify Rank Here
+                            </label>
+                            <div class="emailinput">
+                              <input type="text" class="form-control" id="ap_eamcet_specify_rank" name="ap_eamcet_specify_rank" placeholder="AP EAMCET Specify Rank Here"
+                                formControlName="ap_eamcet_specify_rank">
+                              <div *ngIf="ap_eamcet_specify_rank_herControl.dirty && ap_eamcet_specify_rank_herControl.hasError('required')" class="alert alert-danger">Rank is required</div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="row">
+                          <div class="form-group col-md-6">
+                            <label for="name" class="control-label emaillabel">Inter (%)
+                              <span class="spancolor">*</span>
+                            </label>
+                            <div class="emailinput">
+                              <input type="text" class="form-control" id="intermediate" name="intermediate" placeholder="Inter (%)" formControlName="intermediate">
+                              <div *ngIf="interControl.dirty && interControl.hasError('required')" class="alert alert-danger">Field is required</div>
+                            </div>
+                          </div>
+                          <div class="form-group col-md-6">
+                            <label for="name" class="control-label emaillabel">10th (%)
+                              <span class="spancolor">*</span>
+                            </label>
+                            <div class="emailinput">
+                              <input type="text" class="form-control" id="ssc" name="ssc" placeholder="10th (%)" formControlName="ssc">
+                              <div *ngIf="sscControl.dirty && sscControl.hasError('required')" class="alert alert-danger">Field is required</div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="row">
+                          <div class="form-group col-md-6">
+                            <label for="findus" class=" control-label emaillabel">Category
+                              <span class="spancolor">*</span>
+                            </label>
+                            <div class="emailinput">
+                              <select class="form-control" formControlName="category">
+                                <option value="">Select one</option>
+                                <option value="BC-A">BC-A</option>
+                                <option value="BC-B">BC-B</option>
+                                <option value="BC-C">BC-C</option>
+                                <option value="BC-D">BC-D</option>
+                                <option value="OC">OC</option>
+                                <option value="SC">SC</option>
+                                <option value="ST">ST</option>
+                              </select>
+                              <div *ngIf="categoryControl.dirty && categoryControl.hasError('required')" class="alert alert-danger">Field is required</div>
+                            </div>
+                          </div>
+                          <div class="form-group col-md-6">
+                            <label for="gender" class=" control-label emaillabel">Course
+                              <span class="spancolor">*</span>
+                            </label>
+                            <div class="emailinput">
+                              <select class="form-control" formControlName="course">
+                                <option value="">Select one</option>
+                                <option value="Civil Engineering">
+                                  Civil Engineering
+                                </option>
+                                <option value="Computer Science  Engineering">
+                                  Computer Science Engineering
+                                </option>
+                                <option value="Electronics  Communication Engineering">
+                                  Electronics and Communication Engineering
+                                </option>
+                                <option value="Information Technology">
+                                  Information Technology
+                                </option>
+                                <option value="Mechanical Engineering">
+                                  Mechanical Engineering
+                                </option>
+                                <option value="Freshman Engineering (First B.Tech)">
+                                  Freshman Engineering (First B.Tech)
+                                </option>
+                                <option value="Electrical and Electronics Engineering">
+                                  Electrical and Electronics Engineering
+                                </option>
+                                <option value="Master Of Business Administration">
+                                  Master Of Business Administration
+                                </option>
+
+                                <option value="M.Tech. CAD / CAM">
+                                  M.Tech. CAD / CAM
+                                </option>
+
+                                <option value="M.Tech. Computer Science">
+                                  M.Tech. Computer Science
+                                </option>
+
+                                <option value="M.Tech. Computer Science  Engineering">
+                                  M.Tech. Computer Science Engineering
+                                </option>
+
+                                <option value="M.Tech. Embedded  Systems">
+                                  M.Tech. Embedded Systems
+                                  <span class="spancolor">*</span>
+                                </option>
+                              </select>
+                              <div *ngIf="courseControl.dirty && courseControl.hasError('required')" class="alert alert-danger">Field is required</div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="row">
+                          <div class="form-group col-md-6">
+                            <label for="name" class="control-label emaillabel">Address for Correspondence
+                            </label>
+                            <div class="emailinput">
+                              <textarea type="text" class="form-control" id="address_of_correspondence" name="address_of_correspondence" placeholder="Address for Correspondence"
+                                formControlName="address_of_correspondence" rows="8"></textarea>
+
+                            </div>
+                          </div>
+                          <div class="form-group col-md-6">
+                            <label for="name" class="control-label emaillabel">
+                              Permanent Address
+                            </label>
+                            <div class="emailinput">
+                              <textarea type="text" class="form-control" id="permanent_address" name="permanent_address" placeholder="Permanent Address"
+                                formControlName="permanent_address" rows="8"></textarea>
+
+                            </div>
+                          </div>
+                        </div>
+                        <div class="form-group col-md-12">
+                          <div class="">
+
+                            <a [routerLink]="['/']" class="btn btn-default"> Cancel</a>
+                            <button type="submit" class="btn btn-primary" [disabled]="userForm.invalid">Submit</button>
+                          </div>
+                        </div>
+                        
+                      </fieldset>
+                    </form>
+                  </div> -->
+                </div>
+                <!-- <form class="node-form node-create_admission_registration_fo-form" novalidate class="form-horizontal" (ngSubmit)="registerUser()"
+                  [formGroup]="userForm" id="create-admission-registration-fo-node-form">
+                  <div>
+                    <div class="form-item form-type-textfield form-item-title">
+                      <div class="row">
+                        <div *ngIf="status=='success'" class="alert alert-success" role="alert"> {{ message }}
+                        </div>
+                        <div *ngIf="status=='error'" class="alert alert-danger" role="alert"> {{ message }}
+                        </div>
+                      </div>
+
+                    </div>
+                    <div class="field-type-text field-name-field-enquiry-for field-widget-text-textfield form-wrapper" id="edit-field-enquiry-for">
+                      <div id="field-enquiry-for-add-more-wrapper">
+                        <div class="form-item form-type-textfield form-item-field-enquiry-for-und-0-value">
+                          <label for="edit-field-enquiry-for-und-0-value">Enquiry for
+                            <span class="form-required" title="This field is required.">*</span>
+                          </label>
+                          <input class="text-full form-text required" type="text" id="edit-field-enquiry-for-und-0-value" formControlName="enquiry_for"
+                            size="60" maxlength="255">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field-type-text field-name-field-student-full-name field-widget-text-textfield form-wrapper" id="edit-field-student-full-name">
+                      <div id="field-student-full-name-add-more-wrapper">
+                        <div class="form-item form-type-textfield form-item-field-student-full-name-und-0-value">
+                          <label for="edit-field-student-full-name-und-0-value"> Full Name </label>
+                          <input class="text-full form-text" type="text" id="edit-field-student-full-name-und-0-value" formControlName="full_name"
+                            size="60" maxlength="255">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field-type-text field-name-field-mobile-no field-widget-text-textfield form-wrapper" id="edit-field-mobile-no">
+                      <div id="field-mobile-no-add-more-wrapper">
+                        <div class="form-item form-type-textfield form-item-field-mobile-no-und-0-value">
+                          <label for="edit-field-mobile-no-und-0-value">Mobile No
+                            <span class="form-required" title="This field is required.">*</span>
+                          </label>
+                          <input class="text-full form-text required" type="text" id="edit-field-mobile-no-und-0-value" formControlName="mobile_number"
+                            size="60" maxlength="255">
+                        </div>
+                      </div>
+                    </div>
+
+
+                    <div class="field-type-list-boolean field-name-field-gender field-widget-options-onoff form-wrapper" id="edit-field-gender">
+                      <div class="form-item form-type-checkbox form-item-field-gender-und">
+                        <label class="option" for="edit-field-gender-und">Male
+                          <input type="checkbox" id="edit-field-gender-und" formControlName="gender" value="male" class="form-checkbox"> </label>
+                        <br/>
+
+
+                      </div>
+                    </div>
+                    <div class="field-type-text field-name-field-father-s-name field-widget-text-textfield form-wrapper" id="edit-field-father-s-name">
+                      <div id="field-father-s-name-add-more-wrapper">
+                        <div class="form-item form-type-textfield form-item-field-father-s-name-und-0-value">
+                          <label for="edit-field-father-s-name-und-0-value">Father’s Name </label>
+                          <input class="text-full form-text" type="text" id="edit-field-father-s-name-und-0-value" formControlName="father_name" size="60"
+                            maxlength="255">
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="field-type-taxonomy-term-reference field-name-field-qualified-test field-widget-options-buttons form-wrapper"
+                      id="edit-field-qualified-test">
+                      <div class="form-item form-type-radios form-item-field-qualified-test-und">
+                        <label for="edit-field-qualified-test-und">Qualified Test
+                          <span class="form-required" title="This field is required.">*</span>
+                        </label>
+                        <div id="edit-field-qualified-test-und" class="form-radios">
+                          <div class="form-item form-type-radio form-item-field-qualified-test-und">
+                            <label class="option" for="edit-field-qualified-test-und-12">AP EAMCET
+                              <input type="radio" id="edit-field-qualified-test-und-12" formControlName="qulified_test" value="12" class="form-radio"> </label>
+
+                          </div>
+                          <div class="form-item form-type-radio form-item-field-qualified-test-und">
+                            <label class="option" for="edit-field-qualified-test-und-13">TS EAMCET
+                              <input type="radio" id="edit-field-qualified-test-und-13" formControlName="qulified_test" value="13" class="form-radio">
+                            </label>
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field-type-text field-name-field-ts-eamcet-specify-rank-her field-widget-text-textfield form-wrapper" id="edit-field-ts-eamcet-specify-rank-her">
+                      <div id="field-ts-eamcet-specify-rank-her-add-more-wrapper">
+                        <div class="form-item form-type-textfield form-item-field-ts-eamcet-specify-rank-her-und-0-value">
+                          <label for="edit-field-ts-eamcet-specify-rank-her-und-0-value">TS EAMCET Specify Rank Here </label>
+                          <input class="text-full form-text" type="text" id="edit-field-ts-eamcet-specify-rank-her-und-0-value" formControlName="ts_eamcet_specify_rank"
+                            size="60" maxlength="255">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field-type-text field-name-field-ap-eamcet-specify-rank-her field-widget-text-textfield form-wrapper" id="edit-field-ap-eamcet-specify-rank-her">
+                      <div id="field-ap-eamcet-specify-rank-her-add-more-wrapper">
+                        <div class="form-item form-type-textfield form-item-field-ap-eamcet-specify-rank-her-und-0-value">
+                          <label for="edit-field-ap-eamcet-specify-rank-her-und-0-value">AP EAMCET Specify Rank Here </label>
+                          <input class="text-full form-text" type="text" id="edit-field-ap-eamcet-specify-rank-her-und-0-value" formControlName="ap_eamcet_specify_rank"
+                            size="60" maxlength="255">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field-type-text field-name-field-xii- field-widget-text-textfield form-wrapper" id="edit-field-xii-">
+                      <div id="field-xii-add-more-wrapper">
+                        <div class="form-item form-type-textfield form-item-field-xii--und-0-value">
+                          <label for="edit-field-xii-und-0-value">Inter (%) </label>
+                          <input class="text-full form-text" type="text" id="edit-field-xii-und-0-value" formControlName="intermediate" size="60" maxlength="255">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field-type-text field-name-field-x- field-widget-text-textfield form-wrapper" id="edit-field-x-">
+                      <div id="field-x-add-more-wrapper">
+                        <div class="form-item form-type-textfield form-item-field-x--und-0-value">
+                          <label for="edit-field-x-und-0-value">10th(%) </label>
+                          <input class="text-full form-text" type="text" id="edit-field-x-und-0-value" formControlName="ssc" size="60" maxlength="255">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field-type-taxonomy-term-reference field-name-field-category field-widget-options-select form-wrapper row" id="edit-field-category">
+                      <div class="form-item form-type-select form-item-field-category-und col-md-4">
+                        <label for="edit-field-category-und">Category </label>
+                        <select id="" formControlName="category" class="">
+                          <option value="" selected="">- None -</option>
+                          <option value="BC-A">BC-A</option>
+                          <option value="BC-B">BC-B</option>
+                          <option value="BC-C">BC-C</option>
+                          <option value="BC-D">BC-D</option>
+                          <option value="OC">OC</option>
+                          <option value="SC">SC</option>
+                          <option value="ST">ST</option>
+                        </select>
+                      </div>
+                    </div>
+
+
+                    <div class="row col-md-4">
+                      <label class="control-label" for="inputBasicParent">Course</label>
+                      <select class="" name="course">
+                        <option value="Civil Engineering">
+                          Civil Engineering
+                        </option>
+                        <option value="Electrical and Electronics Engineering">
+                          Electrical and Electronics Engineering
+                        </option>
+                        <option value="Mechanical Engineering">
+                          Mechanical Engineering
+                        </option>
+                        <option value="Electronics and Communication Engineering">
+                          Electronics and Communication Engineering
+                        </option>
+                        <option value="Computer Science and Engineering">
+                          Computer Science and Engineering
+                        </option>
+                        <option value="Information Technolgy">
+                          Information Technolgy
+                        </option>
+                        <option value="Aeronautical Engineering">
+                          Aeronautical Engineering
+                        </option>
+                        <option value="Master of Business Administration">
+                          Master of Business Administration
+                        </option>
+                        <option value="Freshman">
+                          Freshman
+                        </option>
+                        <option value="Software Engineering">
+                          Software Engineering
+                        </option>
+                        <option value="Aerospace Engineering">
+                          Aerospace Engineering
+                        </option>
+                        <option value="Power Electronics and Electrical Drives">
+                          Power Electronics and Electrical Drives
+                        </option>
+                        <option value="CAD/CAM">
+                          CAD/CAM
+                        </option>
+                        <option value="Embedded Systems">
+                          Embedded Systems
+                        </option>
+                        <option value="VLSI">
+                          VLSI
+                        </option>
+                        <option value="Computer Science and Engineering">
+                          Computer Science and Engineering
+                        </option>
+                        <option value="Structural Engineering">
+                          Structural Engineering
+                        </option>
+                        <option value="Computer Center">
+                          Computer Center
+                        </option>
+                        <option value="Admin Office">
+                          Admin Office
+                        </option>
+                        <option value="Library">
+                          Library
+                        </option>
+                        <option value="HouseKeeping">
+                          HouseKeeping
+                        </option>
+                        <option value="M.Tech IT">
+                          M.Tech IT
+                        </option>
+                        <option value="OTHERS  CSE/IT">
+                          OTHERS CSE/IT
+                        </option>
+                        <option value="OTHERS ECE/EEE">
+                          OTHERS ECE/EEE
+                        </option>
+                        <option value="OTHERS ME/CE/Environmental Science">
+                          OTHERS ME/CE/Environmental Science
+                        </option>
+                        <option value="OTHERS (Management&amp; H&amp;S)">
+                          OTHERS (Management&amp; H&amp;S)
+                        </option>
+                        <option value="OTHERS  (Management&amp; H&amp;S)">
+                          OTHERS (Management&amp; H&amp;S)
+                        </option>
+                        <option value="Mathematics">
+                          Mathematics
+                        </option>
+                        <option value="Physics">
+                          Physics
+                        </option>
+                        <option value="Chemistry">
+                          Chemistry
+                        </option>
+                        <option value="English">
+                          English
+                        </option>
+                      </select>
+                    </div>
+
+
+
+
+
+                    <div class="field-type-text-with-summary field-name-field-address-for-correspondence field-widget-text-textarea-with-summary form-wrapper"
+                      id="edit-field-address-for-correspondence">
+                      <div id="field-address-for-correspondence-add-more-wrapper">
+                        <div class="text-format-wrapper">
+                          <div class="text-summary-wrapper"></div>
+                          <div class="form-item form-type-textarea form-item-field-address-for-correspondence-und-0-value">
+                            <label for="edit-field-address-for-correspondence-und-0-value">Address for Correspondence </label>
+                            <div class="form-textarea-wrapper resizable textarea-processed resizable-textarea">
+                              <textarea class="text-full ckeditor-mod form-textarea" id="edit-field-address-for-correspondence-und-0-value" formControlName="address_of_correspondence"
+                                cols="60" rows="10"></textarea>
+                              <div class="grippie"></div>
+                            </div>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field-type-text-with-summary field-name-field-permanent-address field-widget-text-textarea-with-summary form-wrapper"
+                      id="edit-field-permanent-address">
+                      <div id="field-permanent-address-add-more-wrapper">
+                        <div class="text-format-wrapper">
+                          <div class="text-summary-wrapper"></div>
+                          <div class="form-item form-type-textarea form-item-field-permanent-address-und-0-value">
+                            <label for="edit-field-permanent-address-und-0-value">Permanent Address </label>
+                            <div class="form-textarea-wrapper resizable textarea-processed resizable-textarea">
+                              <textarea class="text-full ckeditor-mod form-textarea" id="edit-field-permanent-address-und-0-value" formControlName="permanent_address"
+                                cols="60" rows="10"></textarea>
+                              <div class="grippie"></div>
+                            </div>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+                    <div class="vertical-tabs-panes vertical-tabs-processed">
+
+                    </div>
+                    <div class="form-actions form-wrapper" id="edit-actions">
+                      <input type="submit" id="edit-submit" value="Save" class="form-submit">
+                      <input type="submit" id="edit-preview" value="Preview" class="form-submit">
+                    </div>
+                  </div>
+                </form> -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-3">
+          <div class="aside">
+            <app-news> </app-news>
+          </div>
+        </div>
+       
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,77 @@
+<style>
+  * {
+      margin: 0;
+      padding: 0;
+  }
+
+  body {
+      background: white;
+  }
+
+  .container {
+      border: 1px solid grey;
+      margin: 1rem;
+  }
+
+  [data-tab-info] {
+      display: none;
+  }
+
+  .active[data-tab-info] {
+      display: block;
+  }
+
+  .tab-content {
+      margin-top: 1rem;
+      padding-left: 1rem;
+      font-size: 20px;
+      font-family: sans-serif;
+      font-weight: bold;
+      color: rgb(0, 0, 0);
+  }
+
+  .tabs {
+      border-bottom: 1px solid grey;
+      background-color: rgb(16, 153, 9);
+      font-size: 25px;
+      color: rgb(0, 0, 0);
+      display: flex;
+      margin: 0;
+  }
+
+  .tabs span {
+      background: rgb(16, 153, 9);
+      padding: 10px;
+      border: 1px solid rgb(255, 255, 255);
+  }
+
+  .tabs span:hover {
+      background: rgb(55, 219, 46);
+      cursor: pointer;
+      color: black;
+  }
+</style>
+<!--
+<div class="news-scrolling">
+  <div class="region region-latest-news">
+    <div id="block-views-daily-news-block" class="block block-views">
+      <div class="content">
+        <div class="view view-daily-news view-id-daily_news view-display-id-block view-dom-id-c26644a06ec6e5b0fdca9b41e9123ebb">
+          <div class="view-content">
+            <div class="top-item-news">
+              <marquee scrollamount="10" behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();" style="float:  left;">
+                <span *ngFor="let scrol of scroll">
+                  <a *ngIf="scrol.attachments[0]; else pdf2" href="{{baseApiUrl}}/{{scrol.attachments[0].attachment_path}}" target="_blank">{{scrol.post_title}}</a>
+                  <ng-template #pdf2>
+                    <a [routerLink]="['/marri-laxman-reddy', scrol.guid]">{{scrol.post_title}}</a>
+                  </ng-template>
+                </span>
+              </marquee>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+-->

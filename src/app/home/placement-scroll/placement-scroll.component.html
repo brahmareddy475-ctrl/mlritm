@@ -1,0 +1,43 @@
+<div class="container-fluid news-scrolling">
+    <div class="row align-items-center">
+      <div class="col-lg-2 col-md-2" style="text-align: right; ">
+        <div class="header-left-content" style="font-weight: bold;font-size: 15px;background: #249fe9;display: inline-block;padding: 6px;color: #fff;"><b>Latest Placements :</b></div>
+      </div>
+      <div class="col-lg-9 col-md-9">
+        <div class="header-right-content">
+            <marquee scrollamount="8" behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();" style="float:  left;">
+                <b *ngFor="let scrol of scroll1">
+  <a *ngIf="scrol.attachments[0]; else pdf2" href="{{baseApiUrl}}/{{scrol.attachments[0].attachment_path}}" target="_blank">{{scrol.post_title}}</a>
+  <ng-template #pdf2>
+    <a [routerLink]="['/marri-laxman-reddy', scrol.guid]">{{scrol.post_title}}</a>
+  </ng-template>
+</b>
+            </marquee>
+      </div>
+    </div>
+  </div>
+  </div>
+
+
+<!-- <div class="news-scrolling" style="background-color: #5e6ac8;color:#fff;margin-top: -8px;">
+    <div class="region region-latest-news">
+        <div id="block-views-daily-news-block" class="block block-views">
+            <div class="content">
+                <div class="view view-daily-news view-id-daily_news view-display-id-block view-dom-id-c26644a06ec6e5b0fdca9b41e9123ebb">
+                    <div class="view-content">
+                        <div class="top-item-news">
+                            <marquee scrollamount="8" behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();" style="float:  left;">
+                                <b *ngFor="let scrol of scroll1">
+                  <a *ngIf="scrol.attachments[0]; else pdf2" href="{{baseApiUrl}}/{{scrol.attachments[0].attachment_path}}" target="_blank">{{scrol.post_title}}</a>
+                  <ng-template #pdf2>
+                    <a [routerLink]="['/marri-laxman-reddy', scrol.guid]">{{scrol.post_title}}</a>
+                  </ng-template>
+                </b>
+                            </marquee>
+                        </div>
+                    </div>
+                    </div>                    
+            </div>
+        </div>
+    </div>
+</div> -->

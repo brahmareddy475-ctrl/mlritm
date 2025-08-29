@@ -1,0 +1,95 @@
+<div style="margin-top: 35px;overflow:  hidden;width: 100%;">
+    <app-top-content></app-top-content>
+    </div>
+  <div class="modal fade" id="selectedImageModal">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <button style="z-index: 1;position: relative;margin: 10px 10px 15px 0px;" type="button" class="close" data-dismiss="modal">×</button>
+        <div class="modal-body">
+          <div class="selectedImage" *ngIf="selectedImage">
+         
+              <img [hidden]="loading" class="img-responsive" style="min-height: 378px" (load)="onLoad()" *ngIf="selectedImage.big_image == ''; else normal" width="100%" src="{{baseApiUrl}}/images/gallery/{{selectedImage.image}}">
+              <ng-template #normal>
+                <img [hidden]="loading"  (load)="onLoad()" width="100%" style="min-height: 378px" src="{{baseApiUrl}}/images/gallery/{{selectedImage.big_image}}">
+              </ng-template>
+           
+            <img *ngIf="loading" class="loader"  src="./assets/images/loader.gif" style=" min-height: 378px;display: block;
+            margin: auto;">
+  
+            <div class="btn-back" (click)=navigate(true)>
+              &lt;
+            </div>
+            <div class="btn-forward" (click)=navigate(false)>
+              &gt;
+            </div>
+            <div class="caption">
+              <p>
+                <strong>{{selectedImage.image_title}}</strong>
+              </p>
+              <p>{{selectedImage.description}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section>
+    <div class="container">
+      <div class="main_content">
+        <div class="row">
+          <div class="col-md-9">
+            <div class="row">
+              <div class="min-div item-list" *ngIf="!loader">
+                <img class="loader" src="./assets/images/loader.gif" style="display: block;
+                                  margin: auto;">
+              </div>
+              <div style="margin-top: 10px" *ngIf="loader">
+                <div class="heading1">
+                  <h1>{{gallery_type.type}}</h1>
+                </div>
+  
+  
+  
+  
+                <!-- <ul id="thumbnailsList">
+                      <li *ngFor="let image of (images | imageFilter:filterBy)" >
+                          <a [routerLink] ="['/image', image.id]">
+                              <img src="{{baseApiUrl}}/images/gallery/{{image.image}}" class="tn" width="200" height="160">
+                          </a>
+                      </li>
+                  </ul>  -->
+                <div class="image-list" style="margin: 20px 0px 0 0;">
+                  <div>
+                    <a *ngFor="let image of images">
+                      <div class="col-md-3 col-sm-4 col-xs-6">
+                        <img class="innerstyle img-responsive" data-toggle="modal" data-target="#selectedImageModal" (click)=setSelectedImage(image)
+                          src="{{baseApiUrl}}/images/gallery/{{image.image}}" />
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="aside">
+              <div class="region region-left" *ngIf="gallery_types?.length > 0">
+                <div id="block-menu-menu-civil" class="block block-menu">
+                  <h2>Gallery Type
+                  </h2>
+                  <div class="content">
+                    <ul class="menu menupost">
+                      <li class="first leaf active-trail" *ngFor="let post of gallery_types">
+                        <a [routerLink]="['/content', post.slug]" [routerLinkActiveOptions]="{ exact: true }" class="active-trail" routerLinkActive="active">{{post.type}}</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <app-news> </app-news>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>

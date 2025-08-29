@@ -1,0 +1,158 @@
+<!-- top menu bar starting point-->
+<section class="mlr-header-block">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+      <div class="col-lg-5 col-md-5">
+        <div class="header-left-content">EAMCET Code: MLRS</div>
+      </div>
+      <div class="col-lg-7 col-md-7">
+        <div class="header-right-content">
+          <ul class="float-end">
+            <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/AISHE"><span
+              class="glyphicon glyphicon-user"></span> AISHE</a></li>
+              <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/ARIIA"><span
+                class="glyphicon glyphicon-user"></span> ARIIA</a></li>
+                <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/alumni"><span
+                  class="glyphicon glyphicon-education"></span> ALUMNI</a></li>
+                  <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/iqac"><span
+                    class="glyphicon glyphicon-check"></span> IQAC</a></li>
+                    <li><a href="http://www.mlritm.ac.in/marri-laxman-reddy/loginpage"><span
+                      class="glyphicon glyphicon-education"></span> LOGIN</a></li>
+                      <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/naac"><span
+                        class="glyphicon glyphicon-check"></span> NAAC</a></li>
+                        <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/nba"><span
+                          class="glyphicon glyphicon-education"></span> NBA</a></li>
+                          <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/NIRF"><span
+                            class="glyphicon glyphicon-user"></span> NIRF</a></li>
+                            <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/ugc"><span
+                              class="glyphicon glyphicon-education"></span> UGC</a></li>  
+          <!--  <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/nirf"><span
+                  class="glyphicon glyphicon-check"></span> NIRF</a></li> -->               
+            <!-- <li class="dropdown">
+              <a class=" dropdown-toggle" href="http://www.mlritm.ac.in/marri-laxman-reddy/loginpage" id="navbardrop"
+                data-toggle="dropdown">
+                <span class="glyphicon glyphicon-user"></span>LOGIN</a>
+              <div class="dropdown-menu mlr-dropdown-block">
+            <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/loginpage">Student</a></li>
+            <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/loginpage">Faculty</a></li>
+            <li><a href="https://www.mlritm.ac.in/marri-laxman-reddy/loginpage">E-mail</a></li>
+        </div>
+        </li> -->
+        </ul>
+      </div>
+    </div>
+  </div>
+  </div>
+  <!-- old nav bar ends-->
+</section>
+<!-- top menu bar ending point-->
+
+<!-- <div class="header-Logo">
+    <div class="container">
+        <div class="col-sm-4  col-md-6 col-lg-6 logo">
+            <a [routerLink]="['/']">
+                <img src="./assets/images/mlrs_logo.png" alt="MLRS" class="img-responsive">
+            </a>
+        </div>
+        <div class="col-sm-4 col-md-3 col-lg-3 center">
+            <h4>
+                <p class="awesome">
+                    Counselling Code : EAMCET / ICET / PGCET : <br><span><strong>MLRS</strong></span>
+                </p>
+            </h4>
+
+
+        </div>
+
+        <div class="col-sm-4 col-md-3 col-lg-3 right" style="padding:1px;">
+            <a [routerLink]="['/']">
+                <img src="./assets/images/mlrs_logo_right.png" alt="MLRS" class="img-responsive">
+            </a>
+        </div>
+
+    </div>
+</div> -->
+<!--logo end-->
+
+<section class="mlr-logomenuheader-block sticky-top" (scroll)="onWindowScroll();">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+      <div class="col-sm-12 col-md-5 col-lg-2">
+         <div class="logo">
+            <img class="img-fluid" src="../../../assets/images/logo.png" alt="logo" />
+         </div>
+      </div>
+      <div class="col-sm-12 col-md-7 col-lg-10">
+        <nav class="navbar main-menu header-right-content">
+          <div class="">
+            <div class="navbar-header ">
+              <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mlritm">
+                  <span class="icon-bar"></span>
+                  <span class="icon-bar"></span>
+                  <span class="icon-bar"></span>
+                </button>
+              </div>
+              <div id="navbar" class="navbar-collapse collapse" id="mlritm">
+                <div class="region region-main-menu">
+                  <div id="block-system-main-menu" class="block block-system block-menu">
+                    <div class="content">
+                      <ul class="nav main-nave mlr-mainmenu-block">
+                        <li class="first leaf" routerLinkActive="active">
+                          <a [routerLink]="['/']" routerLinkActive="active"
+                            [routerLinkActiveOptions]="{ exact: true }">Home</a>
+                        </li>
+                        <li class="expanded dropdown" *ngFor="let pet of categories" routerLinkActive="active">
+                          <a [routerLink]="['/marri-laxman-reddy', pet.route]"
+                            routerLinkActive="active">{{pet.menu_title}}</a>
+                          <ul class="dropdown mlr-mainmenu-dropdown" *ngIf="pet.children">
+                            <!-- just modified
+                                                        <li class="first leaf" *ngFor="let description of pet.children" *ngIf !="description.children">
+                                                            <a [routerLink]="['/marri-laxman-reddy', description.guid]">{{description.post_title}}</a>
+                                                        </li>
+                                                        -->
+
+                            <li class="last leaf expanded dropdown" *ngFor="let description of pet.children"
+                              routerLinkActive="active">
+                              <a href="{{baseApiUrl}}/{{description.menuss.attachments[0].attachment_path}}"
+                                target="_blank"
+                                *ngIf="description.menuss.attachments.length > 0; else pdf">{{description.menu_title}}</a>
+                              <ng-template #pdf>
+                                <a [routerLink]="['/marri-laxman-reddy', description.route]"
+                                  routerLinkActive="active">{{description.menu_title}}</a>
+                              </ng-template>
+
+                              <ul class="dropdown mlr-mainmenu-dropdown" *ngIf="description.children">
+                                <li class="first leaf" *ngFor="let child of description.children"
+                                  routerLinkActive="active">
+                                  <!-- <a [routerLink]="['/marri-laxman-reddy', child.route]" routerLinkActive="active">{{child.menu_title}}</a> -->
+
+                                  <a href="{{baseApiUrl}}/{{child.menuss.attachments[0].attachment_path}}"
+                                    target="_blank"
+                                    *ngIf="child.menuss.attachments.length > 0; else pdf">{{child.menu_title}}</a>
+                                  <ng-template #pdf>
+                                    <a [routerLink]="['/marri-laxman-reddy', child.route]"
+                                      routerLinkActive="active">{{child.menu_title}}</a>
+                                  </ng-template>
+                                </li>
+                              </ul>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<app-news-scroll [scroll]="scroll"></app-news-scroll><br><br>
+<app-placement-scroll [scroll1]="scroll1"></app-placement-scroll>

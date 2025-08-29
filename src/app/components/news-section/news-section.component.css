@@ -1,0 +1,272 @@
+/* .campus-events-calender li{
+    background: #FFF;
+    padding: 5px 7px;
+    border: 1px solid #ccc;
+}
+.campus-events-calender .views-field {
+    float: left;
+    width: 25%;
+    padding-left: 10px;
+    text-indent: 0px;
+    font-size: 12px;
+    text-align: left;
+}
+.field-content h4{
+    font-size: 16px;
+    line-height: 20px;
+    color: #112842;
+    padding-bottom: 5px;
+    margin-bottom: 3px;
+    border-bottom: 0px;
+    text-overflow: ellipsis;
+    white-space: pre;
+    overflow: hidden;
+    letter-spacing: 0px;
+}
+.campus-events-calender .views-field {
+
+    text-indent: 0px;
+    font-size: 12px;
+    text-align: center;
+    margin: 5px auto;
+    border-radius: 3px;
+    border-radius: 3px;
+    display: inline-block;
+    float: left;
+    color: #fff;
+    text-align: center;
+    padding: 8px 0;
+    margin-right: 5px;
+    text-transform: uppercase;
+    width: 28%;
+    background: #02294e;
+    background: -webkit-linear-gradient(to top, #012951, #03294e);
+    background: linear-gradient(to top, #012951, #03294e);
+}
+.events-calender .field-content {
+    width: 78%;
+    color: #252424;
+    text-indent: 0px;
+    font-size: 13px;
+    padding: 10px 0px;
+
+}
+.field-content .ho-ev-link {
+    color: #112842;
+    padding-bottom: 5px;
+    margin-bottom: 3px;
+    border-bottom: 0px;
+    text-overflow: ellipsis;
+    white-space: pre;
+    overflow: hidden;
+    letter-spacing: 0px;
+}
+.events-calender .field-content p{
+    font-size: 12px;
+    color: #a29f9f;
+}
+
+.cs-style-3 figure {
+	overflow: hidden;
+	padding-bottom: 10px;
+}
+.cs-style-3 figure img {
+	-webkit-transition: -webkit-transform 0.4s;
+	-moz-transition: -moz-transform 0.4s;
+	transition: transform 0.4s;
+}
+.no-touch .cs-style-3 figure:hover img, .cs-style-3 figure.cs-hover img {
+	-webkit-transform: translateY(-50px);
+	-moz-transform: translateY(-50px);
+	-ms-transform: translateY(-50px);
+	transform: translateY(-50px);
+}
+.cs-style-3 figure {
+    overflow: hidden;
+    padding-bottom: 4px;
+}
+
+.inner figure {
+    position: relative;
+}
+.cs-style-3 figcaption {
+	width: 100%;
+	top: auto;
+	bottom: 0px;
+
+}
+.cs-style-3 ul li .bottom-block {
+	display: block;
+	padding: 30px 0 0 0;
+	border-top: 1px #e8eef0 solid;
+	font-size: 12px;
+	color: #96adba;
+}
+.cs-style-3 ul li .date {
+	display: block;
+	float: left;
+}
+.cs-style-3  li .icon {
+	display: block;
+	float: left;
+	margin-right: 10px;
+	margin-top: 2px;
+}
+.cs-style-3  li .icon span {
+	font-size: 20px !important;
+	color: #c5d4da !important;
+}
+.cs-style-3 ul li .comment {
+	display: block;
+	float: right;
+}
+.cs-style-3  li .date span, 
+.cs-style-3  li .comment span {
+	font-weight: 700;
+	color: #5c7e91;
+}
+.cs-style-3 .know-more-wrapper {
+	display: block;
+	text-align: center;
+	position: relative;
+}
+.cs-style-3 .know-more-wrapper:after {
+	width: 100%;
+	height: 1px;
+	background: #daddde;
+	content: "";
+	position: absolute;
+	left: 0px;
+	top: 14px;
+	z-index: 1;
+}
+.cs-style-3 .know-more {
+	display: inline-block;
+	padding: 0 30px;
+	position: relative;
+	background: #f3f6f8;
+	z-index: 2;
+	font-family: 'texgyreadventorbold';
+	font-size: 14px;
+	color: #645847;
+	text-transform: uppercase;
+}
+.ncs-style-3 a.know-more span {
+	margin-left: 4px;
+	vertical-align: middle;
+	margin-top: -2px;
+	display: inline-block;
+	color: #ff9600;
+	transition: all 0.3s ease 0s;
+}
+.cs-style-3 a.know-more:hover span {
+	color: #17a43b;
+}
+.cs-style-3 .cnt-block {
+    display: block;
+    padding: 10px;
+    background: #fff;
+    position: relative;
+    margin-top: -5px;
+}
+.cs-style-3 figure img {
+    width: 100%;
+    display: block;
+    position: relative;
+}
+.cs-style-3 li{
+    background: none;
+}
+a {
+    text-decoration: none !important;
+    outline: none;
+    -moz-transition: all 0.3s ease 0s;
+    -o-transition: all 0.3s ease 0s;
+    -webkit-transition: all 0.3s ease 0s;
+    -ms-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+}
+.cs-style-3 li .bottom-block {
+    display: block;
+    padding: 10px 0 0 0;
+    border-top: 1px #e8eef0 solid;
+    font-size: 12px;
+    color: #96adba;
+}
+.cs-style-3 li .cnt-block h3 {
+    display: block;
+    font-family: 'texgyreadventorregular';
+    font-size: 16px;
+    color: #41484d;
+    line-height: 24px;
+    text-transform: none;
+    text-indent: 0px;
+} */
+
+.campusnews {
+    display: block;
+    width: 100%;
+    border: 3;
+    background-color: lightyellow;
+    color: maroon;
+    padding: 14px 28px;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.campusnews1 {
+    display: block;
+    width: 100%;
+    border: 3;
+    background-color: yellow;
+    color: maroon;
+    padding: 14px 28px;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.campusnews2 {
+    display: block;
+    width: 100%;
+    border: 3;
+    background-color: green;
+    color: maroon;
+    padding: 14px 28px;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.campusnews3 {
+    display: block;
+    width: 100%;
+    border: 3;
+    background-color: cyan;
+    color: maroon;
+    padding: 14px 28px;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.campusnews:hover {
+    background-color: #eee;
+    color: Green;
+}
+
+.campusnews1:hover {
+    background-color: #eee;
+    color: Green;
+}
+
+.campusnews2:hover {
+    background-color: #eee;
+    color: Green;
+}
+
+.campusnews3:hover {
+    background-color: #eee;
+    color: Green;
+}

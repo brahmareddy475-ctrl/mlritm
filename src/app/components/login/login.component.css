@@ -1,0 +1,62 @@
+.login{
+    color: #FFF;
+    overflow: hidden;
+    margin-top: 50px;
+}
+.login .imgDiv h2{
+    text-align: right;
+    padding: 0px 20px;
+}
+.login .right-agile h2{
+    text-align: left;
+}
+.right-agile {
+    float: right;
+    width: 50%;
+    padding: 20px 30px;
+    background: url('/assets/images/news-2.png') no-repeat right #ff8686;
+    min-height: 273px;
+}
+.login .imgDiv {
+    float: left;
+    width: 50%;
+    padding: 20px 30px;
+    background: url('/assets/images/Cybersecurity.jpg');
+    position: relative;
+    background-size: cover;
+}
+.login .imgDiv::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(31, 44, 115, 0.57);
+    background: linear-gradient(to right, rgba(3, 50, 130, 1), rgba(95, 87, 87, 0.48), rgb(0, 17, 53));
+}
+    .login .imgDiv .col-md-12{
+    z-index: 999;
+    }
+.login .imgDiv img {
+    float: left;
+    width: 50%;
+}
+.login p{
+    font-size: 16px;
+    line-height: 28px;
+    padding-right: 17%;
+    margin-top: 20px;
+}
+.login ul li{
+    float: none;
+    line-height: 35px;
+}
+.login ul{text-align: right;margin-top: 20px;z-index: 9;}
+.login ul li a{color: #d6d6d6;
+    letter-spacing: 1px;
+    font-weight: bold;
+    font-size: 18px;}
+.login ul{
+    padding: 0px 20px;
+}

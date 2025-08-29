@@ -1,0 +1,10 @@
+.headingnot{
+    margin: 0px auto;
+    display: block;
+    
+ }
+ .headingnot h2{
+     color: #8c1515;
+     font-size: 22px;
+     font-family: 'Roboto-Black';
+ }

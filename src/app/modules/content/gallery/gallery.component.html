@@ -1,0 +1,89 @@
+<div style="margin-top: 35px;overflow:  hidden;width: 100%;">
+    <app-top-content></app-top-content>
+    </div>
+  <section>
+    <div class="container">
+      <div class="main_content">
+        <div class="row">
+          <div class="col-md-9">
+            <div class="heading1">
+              <h1>Gallery</h1>
+            </div>
+            <div class="min-div item-list" *ngIf="!loader">
+              <img class="loader" src="./assets/images/loader.gif" style="display: block;
+                            margin: auto;">
+            </div>
+            <div class="region region-content" *ngIf="loader">
+              <div id="block-system-main" class="block block-system">
+  
+  
+                <div class="content">
+  
+                  <div class="media-gallery-collection mg-collection-gallery_collections mg-col">
+                    <div *ngFor="let gallery of gallerys">
+                      <div id="node-153" style="height: 210px;" class="col-md-3 col-sm-4 col-xs-12 node node-media-gallery node-teaser mg-gallery mg-teaser clearfix"
+                        about="/?q=content/traditional-day-2015-16" typeof="sioc:Item foaf:Document">
+  
+  
+                        <h2 property="dc:title" datatype="">
+                          <a [routerLink]="['/content', gallery.slug]">{{gallery.type}}</a>
+                        </h2>
+  
+  
+                        <div class="content">
+                          <div class="media-collection-item-wrapper">
+                            <img class="stack-image" src="./assets/images/stack_bg.png">
+                            <div class="media-gallery-item">
+                              <div class="top">
+                                <div class="top-inset-1">
+                                  <div class="top-inset-2"></div>
+                                </div>
+                              </div>
+                              <div class="gallery-thumb-outer">
+                                <div class="gallery-thumb-inner">
+                                  <a [routerLink]="['/content', gallery.slug]" class="media-gallery-thumb">
+                                    <img typeof="foaf:Image" class="tn" src="{{baseApiUrl}}/images/gallery/{{gallery.image}}" alt="">
+                                  </a>
+                                </div>
+                              </div>
+                              <div class="bottom">
+                                <div class="bottom-inset-1">
+                                  <div class="bottom-inset-2"></div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <a [routerLink]="['/content', gallery.slug]" class="meta-wrapper cbEnabled hover">
+                            <span class="top slider">
+                              <span class="top-inner slider"></span>
+                            </span>
+                            <span class="meta-outer slider">
+                              <span class="meta-inner slider">
+                                <span class="media-title">{{gallery.type}}</span>
+                                <span class="media-description">
+                                  <span>{{gallery.total}}</span>
+                                </span>
+                              </span>
+                            </span>
+                            <span class="bottom slider">
+                              <span class="bottom-inner slider"></span>
+                            </span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="aside">
+  
+              <app-news> </app-news>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>

@@ -1,0 +1,144 @@
+<section class="news-section" style="background-color:yellow;">
+<div>
+<h2 style="text-align: center;color: black; line-height: 35px;font-size:35px;margin-bottom: 30px;"> Campus Life</h2> <hr></div>
+
+		
+		
+		
+		<div class="container" style="background-color:lightgreen;">
+    
+		
+        <div class="row"  style="max-height: 300px; overflow-y: auto;">
+          <div class="col-md-4" style="max-height: 300px; overflow-y: auto;">
+		  
+		 
+ <app-news></app-news>
+			
+			
+            <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+          </div>
+          <div class="col-md-4" style="max-height: 300px; overflow-y: auto;">
+            <h2>Heading2</h2>
+            
+			
+			
+		<!--	<div class="col-md-4 col-sm-4"> -->
+        <div class="events-calender">
+          <h2> Events Calender </h2>
+          <ul class="campus-events-calender">
+            <li *ngFor="let cal of arrayData | slice:0:5 ">
+              <div class="views-field">
+                <p style="font-size: 15px">{{cal.event_date | date:'dd'}}</p>
+                <p>{{cal.event_date | date:'MMM ,y'}}</p>
+              </div>
+              <div class="field-content">
+                <ng-container *ngIf="cal.page == 1;else next">
+                  <!-- <a [routerLink]="['/marri-laxman-reddy/', newss.guid]">{{newss.post_title}}</a> -->
+                  <h4><a [routerLink]="['/marri-laxman-reddy/', cal.guid]">{{cal.post_title}}</a></h4>
+                </ng-container>
+                <ng-template #next>
+                  <ng-container *ngIf="cal.post_title != 'ICRAMMT – 2018'">
+                    <ng-container *ngIf="cal.is_url === 1;else second">
+                      <div>
+
+                        <ng-container *ngIf="cal.taget === 1;else fifth">
+                          <h4><a href="{{cal.url_name}}" target="_blank">{{cal.post_title}}</a></h4>
+                        </ng-container>
+                        <ng-template #fifth>
+                          <h4><a href="{{cal.url_name}}">{{cal.post_title}}</a></h4>
+                        </ng-template>
+                        <!-- <p></p> -->
+                        <ng-container *ngIf="cal.value">
+                          <p style="padding-left: 10px">
+                            {{cal.value}} Days Left
+                          </p>
+                        </ng-container>
+                      </div>
+                    </ng-container>
+
+                    <ng-template #second>
+
+                      <div *ngIf="cal.attachments[0]; else pdf">
+                        <h4><a href="{{baseApiUrl}}/{{cal.attachments[0].attachment_path}}"
+                            target="_blank">{{cal.post_title}}</a></h4>
+                        <!-- <p></p> -->
+                        <ng-container *ngIf="cal.value">
+                          <p style="padding-left: 10px">
+                            {{cal.value}} Days Left
+                          </p>
+                        </ng-container>
+                      </div>
+                      <ng-template #pdf>
+                        <h4>{{cal.post_title}}</h4>
+                        <!-- <p>{{cal.event_date | date:'h:mm a'}}</p> -->
+                        <ng-container *ngIf="cal.value">
+                          <p style="padding-left: 10px">
+                            {{cal.value}} Days Left
+                          </p>
+                        </ng-container>
+                      </ng-template>
+                    </ng-template>
+                  </ng-container>
+                </ng-template>
+                <ng-container *ngIf="cal.post_title == 'ICRAMMT – 2018'">
+                  <div *ngIf="cal.attachments[0]; else pdf">
+                    <h4><a href="https://icrammt.com/" target="_blank">{{cal.post_title}}</a></h4>
+                    <!-- <p>{{cal.event_date | date:'h:mm a'}}</p> -->
+                    <ng-container *ngIf="cal.value">
+                      <p style="padding-left: 10px">
+                        {{cal.value}} Days Left
+                      </p>
+                    </ng-container>
+                  </div>
+                </ng-container>
+              </div>
+            </li>
+          </ul>
+          <p class="more">
+            <a [routerLink]="['campus-events-calendar']">Read More..</a>
+          </p>
+        </div>
+   <!--   </div>  -->
+			
+			
+			
+			
+			
+			
+            <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+          </div>
+          <div class="col-md-4" style="max-height: 300px; overflow-y: auto;">
+            
+			
+			
+			
+			
+		<!--	<div class="col-md-4 col-sm-4 awards"> -->
+        <h2> Awards / Recognitions</h2>
+
+        <img src="./assets/images/awards.jpg" alt="" class="img-responsive">
+        <p>The College has been Accredited by National Board of Accreditation (NBA), National Assessment and
+          Accreditation Council (NAAC) with 'A' Grade and recognized by Scientific and Industrial Research
+          Organization(SIRO). </p>
+        <p class="more">
+          <a [routerLink]="['awards-recognition']">Read More..</a>
+        </p>
+      
+	  
+	 <!-- </div>  -->
+			
+			
+			
+			
+			
+            <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+          </div>
+        </div>
+
+        <hr>
+
+      </div> <!-- /container -->
+
+
+
+</section> 

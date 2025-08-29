@@ -1,0 +1,721 @@
+                [
+  {
+    "id": 1,
+    "parent_id": null,
+    "route": "about-us",
+    "menu_title": "About Us",
+    "menuss": {
+      "id": 1,
+      "guid": "about-us",
+      "attachments": []
+    },
+    "children": [
+      {
+        "id": 2,
+        "parent_id": "1",
+        "route": "vision-and-mission",
+        "menu_title": "Vision and Mission",
+        "menuss": {
+          "id": 2,
+          "guid": "vision-and-mission",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 3,
+        "parent_id": "1",
+        "route": "principal-s-desk",
+        "menu_title": "Principal's Desk",
+        "menuss": {
+          "id": 3,
+          "guid": "principal-s-desk",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 4,
+        "parent_id": "1",
+        "route": "management",
+        "menu_title": "Management",
+        "menuss": {
+          "id": 4,
+          "guid": "management",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 148,
+        "parent_id": "100",
+        "route": "Committees",
+        "menu_title": "Committees",
+        "menuss": {
+          "id": 4,
+          "guid": "Committees",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 57,
+        "parent_id": "1",
+        "route": "brochure",
+        "menu_title": "Brochure",
+        "menuss": {
+          "id": 342,
+          "guid": "brochure",
+          "attachments": [
+            {
+              "id": 292,
+              "name": "",
+              "attachment_path": "files\\5af80b90e2febbrochure.pdf",
+              "attachment_type": "application/pdf",
+              "attachment_title": "",
+              "attachment_url": "D:\\xampp\\htdocs\\mlritm_admin\\public/images/files\\5af80b90e2febbrochure.pdf",
+              "attachment_url_target": "_blank",
+              "attachment_description": "",
+              "attachmentable_id": "342",
+              "attachmentable_type": "App\\Posts",
+              "created_at": "2018-05-12 15:55:28",
+              "updated_at": "2018-05-12 15:55:28"
+            }
+          ]
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "parent_id": null,
+    "route": "admissions",
+    "menu_title": "Admissions",
+    "menuss": {
+      "id": 5,
+      "guid": "admissions",
+      "attachments": []
+    },
+    "children": []
+  },
+  {
+    "id": 6,
+    "parent_id": null,
+    "route": "departments",
+    "menu_title": "Departments",
+    "menuss": {
+      "id": 328,
+      "guid": "departments",
+      "attachments": []
+    },
+    "children": [
+      {
+        "id": 7,
+        "parent_id": "6",
+        "route": "civil-engineering",
+        "menu_title": "Civil Engineering",
+        "menuss": {
+          "id": 91,
+          "guid": "civil-engineering",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 8,
+        "parent_id": "6",
+        "route": "computer-science-engineering",
+        "menu_title": "Computer Science & Engineering",
+        "menuss": {
+          "id": 106,
+          "guid": "computer-science-engineering",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 9,
+        "parent_id": "6",
+        "route": "electronics-communication-engineering",
+        "menu_title": "Electronics & Communication Engineering",
+        "menuss": {
+          "id": 121,
+          "guid": "electronics-communication-engineering",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 10,
+        "parent_id": "6",
+        "route": "information-technology",
+        "menu_title": "Information Technology",
+        "menuss": {
+          "id": 138,
+          "guid": "information-technology",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 11,
+        "parent_id": "6",
+        "route": "mechanical-engineering",
+        "menu_title": "Mechanical Engineering",
+        "menuss": {
+          "id": 143,
+          "guid": "mechanical-engineering",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 58,
+        "parent_id": "6",
+        "route": "electrical-and-electronics-engineering",
+        "menu_title": "Electrical and Electronics Engineering",
+        "menuss": {
+          "id": 437,
+          "guid": "electrical-and-electronics-engineering",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 12,
+        "parent_id": "6",
+        "route": "freshman-engineering-first-b-tech-",
+        "menu_title": "Freshman Engineering (First B.Tech)",
+        "menuss": {
+          "id": 155,
+          "guid": "freshman-engineering-first-b-tech-",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 13,
+        "parent_id": "6",
+        "route": "master-of-business-administration",
+        "menu_title": "P.G Programmes",
+        "menuss": {
+          "id": 163,
+          "guid": "master-of-business-administration",
+          "attachments": []
+        },
+        "children": [
+          {
+            "id": 14,
+            "parent_id": "13",
+            "route": "master-of-business-administration",
+            "menu_title": "Master Of Business Administration",
+            "menuss": {
+              "id": 163,
+              "guid": "master-of-business-administration",
+              "attachments": []
+            },
+            "children": []
+          },
+          {
+            "id": 15,
+            "parent_id": "13",
+            "route": "m-tech-cad-cam",
+            "menu_title": "M.Tech. CAD / CAM",
+            "menuss": {
+              "id": 172,
+              "guid": "m-tech-cad-cam",
+              "attachments": []
+            },
+            "children": []
+          },
+          {
+            "id": 16,
+            "parent_id": "13",
+            "route": "m-tech-computer-science",
+            "menu_title": "M.Tech. Computer Science",
+            "menuss": {
+              "id": 178,
+              "guid": "m-tech-computer-science",
+              "attachments": []
+            },
+            "children": []
+          },
+          {
+            "id": 17,
+            "parent_id": "13",
+            "route": "m-tech-computer-science-engineering",
+            "menu_title": "M.Tech. Computer Science  Engineering",
+            "menuss": {
+              "id": 184,
+              "guid": "m-tech-computer-science-engineering",
+              "attachments": []
+            },
+            "children": []
+          },
+          {
+            "id": 18,
+            "parent_id": "13",
+            "route": "m-tech-embedded-systems",
+            "menu_title": "M.Tech. Embedded  Systems",
+            "menuss": {
+              "id": 190,
+              "guid": "m-tech-embedded-systems",
+              "attachments": []
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "parent_id": null,
+    "route": "placement-cell",
+    "menu_title": "Placement Cell",
+    "menuss": {
+      "id": 19,
+      "guid": "placement-cell",
+      "attachments": []
+    },
+    "children": [
+      {
+        "id": 20,
+        "parent_id": "19",
+        "route": "students-selected-in-2017-18",
+        "menu_title": "Students Selected in 2017-18",
+        "menuss": {
+          "id": 90,
+          "guid": "students-selected-in-2017-18",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 21,
+        "parent_id": "19",
+        "route": "students-selected-in-2016-17",
+        "menu_title": "Students Selected in 2016-17",
+        "menuss": {
+          "id": 21,
+          "guid": "students-selected-in-2016-17",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 22,
+        "parent_id": "19",
+        "route": "students-selected-in-2015-16",
+        "menu_title": "Students Selected in 2015-16",
+        "menuss": {
+          "id": 22,
+          "guid": "students-selected-in-2015-16",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 23,
+        "parent_id": "19",
+        "route": "students-selected-in-2014-15",
+        "menu_title": "Students Selected in 2014-15",
+        "menuss": {
+          "id": 23,
+          "guid": "students-selected-in-2014-15",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 24,
+        "parent_id": "19",
+        "route": "students-selected-in-2013-14",
+        "menu_title": "Students Selected in 2013-14",
+        "menuss": {
+          "id": 24,
+          "guid": "students-selected-in-2013-14",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 25,
+        "parent_id": "19",
+        "route": "companies-visited",
+        "menu_title": "Companies Visited",
+        "menuss": {
+          "id": 25,
+          "guid": "companies-visited",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 26,
+        "parent_id": "19",
+        "route": "placement-statistics",
+        "menu_title": "Placement Statistics",
+        "menuss": {
+          "id": 26,
+          "guid": "placement-statistics",
+          "attachments": []
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "parent_id": null,
+    "route": "research-development",
+    "menu_title": "Research",
+    "menuss": {
+      "id": 27,
+      "guid": "research-development",
+      "attachments": []
+    },
+    "children": [
+      {
+        "id": 28,
+        "parent_id": "27",
+        "route": "research-development",
+        "menu_title": "Research & Development",
+        "menuss": {
+          "id": 27,
+          "guid": "research-development",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 29,
+        "parent_id": "27",
+        "route": "facultypaper-publications",
+        "menu_title": "Faculty Paper Publications",
+        "menuss": {
+          "id": 29,
+          "guid": "facultypaper-publications",
+          "attachments": []
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "parent_id": null,
+    "route": "activities",
+    "menu_title": "Activities",
+    "menuss": {
+      "id": 30,
+      "guid": "activities",
+      "attachments": []
+    },
+    "children": [
+      {
+        "id": 34,
+        "parent_id": "30",
+        "route": "professional-societies",
+        "menu_title": "Professional societies",
+        "menuss": {
+          "id": 31,
+          "guid": "professional-societies",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 35,
+        "parent_id": "30",
+        "route": "co-curricular",
+        "menu_title": "Co-Curricular",
+        "menuss": {
+          "id": 32,
+          "guid": "co-curricular",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 36,
+        "parent_id": "30",
+        "route": "extra-curricular",
+        "menu_title": "Extra Curricular",
+        "menuss": {
+          "id": 33,
+          "guid": "extra-curricular",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 37,
+        "parent_id": "30",
+        "route": "activities",
+        "menu_title": "Cultural",
+        "menuss": {
+          "id": 30,
+          "guid": "activities",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 38,
+        "parent_id": "30",
+        "route": "articles",
+        "menu_title": "Articles",
+        "menuss": {
+          "id": 35,
+          "guid": "articles",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 39,
+        "parent_id": "30",
+        "route": "quizes",
+        "menu_title": "Quizes",
+        "menuss": {
+          "id": 36,
+          "guid": "quizes",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 40,
+        "parent_id": "30",
+        "route": "social-media",
+        "menu_title": "Social Media",
+        "menuss": {
+          "id": 37,
+          "guid": "social-media",
+          "attachments": []
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "parent_id": null,
+    "route": "facilities",
+    "menu_title": "Facilities",
+    "menuss": {
+      "id": 38,
+      "guid": "facilities",
+      "attachments": []
+    },
+    "children": [
+      {
+        "id": 41,
+        "parent_id": "31",
+        "route": "library",
+        "menu_title": "Library",
+        "menuss": {
+          "id": 39,
+          "guid": "library",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 42,
+        "parent_id": "31",
+        "route": "computer-cente",
+        "menu_title": "Computer Center",
+        "menuss": {
+          "id": 40,
+          "guid": "computer-cente",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 43,
+        "parent_id": "31",
+        "route": "auditorium",
+        "menu_title": "Auditorium",
+        "menuss": {
+          "id": 41,
+          "guid": "auditorium",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 44,
+        "parent_id": "31",
+        "route": "communication-skills",
+        "menu_title": "Communication skills",
+        "menuss": {
+          "id": 42,
+          "guid": "communication-skills",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 45,
+        "parent_id": "31",
+        "route": "games-sports",
+        "menu_title": "Games & Sports",
+        "menuss": {
+          "id": 43,
+          "guid": "games-sports",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 46,
+        "parent_id": "31",
+        "route": "transport",
+        "menu_title": "Transport",
+        "menuss": {
+          "id": 44,
+          "guid": "transport",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 47,
+        "parent_id": "31",
+        "route": "cafeteria",
+        "menu_title": "Cafeteria",
+        "menuss": {
+          "id": 45,
+          "guid": "cafeteria",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 48,
+        "parent_id": "31",
+        "route": "hostel",
+        "menu_title": "Hostel",
+        "menuss": {
+          "id": 46,
+          "guid": "hostel",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 49,
+        "parent_id": "31",
+        "route": "health-center",
+        "menu_title": "Health center",
+        "menuss": {
+          "id": 47,
+          "guid": "health-center",
+          "attachments": []
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "parent_id": null,
+    "route": "alumni",
+    "menu_title": "Alumni",
+    "menuss": {
+      "id": 48,
+      "guid": "alumni",
+      "attachments": []
+    },
+    "children": [
+      {
+        "id": 50,
+        "parent_id": "32",
+        "route": "alumni-association",
+        "menu_title": "Alumni Association",
+        "menuss": {
+          "id": 49,
+          "guid": "alumni-association",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 51,
+        "parent_id": "32",
+        "route": "alumni-committee",
+        "menu_title": "Alumni Committee",
+        "menuss": {
+          "id": 50,
+          "guid": "alumni-committee",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 52,
+        "parent_id": "32",
+        "route": "alumni-functions",
+        "menu_title": "Alumni Functions",
+        "menuss": {
+          "id": 53,
+          "guid": "alumni-functions",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 53,
+        "parent_id": "32",
+        "route": "alumni-responsibilities",
+        "menu_title": "Alumni Responsibilities",
+        "menuss": {
+          "id": 52,
+          "guid": "alumni-responsibilities",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 54,
+        "parent_id": "32",
+        "route": "alumni-meets-and-activities",
+        "menu_title": "Alumni Meets and Activities",
+        "menuss": {
+          "id": 54,
+          "guid": "alumni-meets-and-activities",
+          "attachments": []
+        },
+        "children": []
+      },
+      {
+        "id": 55,
+        "parent_id": "32",
+        "route": "alumni",
+        "menu_title": "Alumni Members",
+        "menuss": {
+          "id": 48,
+          "guid": "alumni",
+          "attachments": []
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "parent_id": null,
+    "route": "contact-us",
+    "menu_title": "Contact Us",
+    "menuss": {
+      "id": 56,
+      "guid": "contact-us",
+      "attachments": []
+    },
+    "children": []
+  }
+]

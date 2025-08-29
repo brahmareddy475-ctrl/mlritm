@@ -1,0 +1,67 @@
+.campusnews {
+    display: block;
+    width: 100%;
+    border: 1;
+    background-color: lightyellow;
+    color: maroon;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.campusnews1 {
+    display: block;
+    width: 100%;
+    border: 1;
+    background-color: yellow;
+    color: maroon;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.campusnews2 {
+    display: block;
+    width: 100%;
+    border: 1;
+    background-color: green;
+    color: maroon;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.campusnews3 {
+    display: block;
+    width: 100%;
+    border: 1;
+    background-color: cyan;
+    color: maroon;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.campusnews:hover {
+    background-color: #eee;
+    color: Green;
+}
+
+.campusnews1:hover {
+    background-color: #eee;
+    color: Green;
+}
+
+.campusnews2:hover {
+    background-color: #eee;
+    color: Green;
+}
+
+.campusnews3:hover {
+    background-color: #eee;
+    color: Green;
+}

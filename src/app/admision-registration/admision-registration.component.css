@@ -1,0 +1,67 @@
+
+.passwordlabel{
+    padding : 0px 10px 10px 10px;
+}
+.emaillabel{
+    padding: 0px 10px 10px 10px;
+    color: black;
+}
+.emailinput{
+    padding: 0px 10px;
+}
+.loginpage{
+    margin: 0px;
+}
+.loginpage .main{
+    padding: 20px 0 0 0;
+}
+.form-group{
+    margin: 0 0 15px 0;
+    padding: 0px;
+}
+.shopping-cart-total-box{
+    background: #2e91cf !important;
+    padding: 22px 22px 12px 22px;
+    margin: 10px 0px 20px 0px;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.shopping-cart-total-box .total {
+    width: 100%;
+    color: #fff;
+}
+
+.shopping-cart-total-box tbody tr:first-of-type {
+    text-transform: uppercase;
+}
+.order h4 {
+    margin-bottom: 10px;
+}
+
+
+.shopping-cart-total-box .total .content p {
+        margin: 0 0 10px;
+    }
+
+
+.shopping-cart-total-box .total .content p a {
+    color: #0f1010;
+}
+
+body {
+    background: #212121;
+    color: #696868;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.spancolor {
+    color: red;
+}
+
+.alert {
+    padding: 0px;
+    margin-top: 5px;
+    border: 1px solid transparent; 
+    border-radius: 4px;
+}

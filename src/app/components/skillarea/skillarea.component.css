@@ -1,0 +1,120 @@
+/* .categories_sub h3 {
+    color: #222222;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+.centers-title
+{
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 30px;
+    font-size: 40px;
+    text-align: center;
+    color: #eb1d50;
+}
+.centers-title:after {
+    content: "";
+    position: absolute;
+    width: 7.5%;
+    left: 46.5%;
+    height: 45px;
+    border-bottom: 1px solid #eb1d50;
+}
+.categories_sub {
+    text-align: right;
+}
+.categories-left1 {
+    background: url(/assets/images/malrim-lab.gif) no-repeat center;
+    background-size: cover;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    -moz-background-size: cover;
+    height: 382px;
+}
+.categories_sub1,.categories_sub2 {
+    padding: 2em;
+    border: 1px solid #efefef;
+}
+.categories_sub1:nth-child(2){
+	border:none;
+}
+.categories_sub1:nth-child(1),.categories_sub1:nth-child(3){
+	border-right:none;
+	border-left:none;
+}
+.categories_sub2:nth-child(2){
+	border-top:none;
+	border-bottom:none;
+	border-right:none;
+}
+.categories_sub2:nth-child(1),.categories_sub2:nth-child(3){
+	border-right:none;
+}
+.cats{
+	padding-right:0;
+}
+.cats1{
+	padding-left:0;
+}
+.categories-left{
+	background:#fff;
+	    box-shadow: -3px 0px 15px 1px rgba(0, 0, 0, 0.08);
+}
+h5.card-title {
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 1em;
+    color: #000;
+}
+p.card-text {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8em;
+    letter-spacing: 1px;
+}
+.heading-agileinfo {
+    letter-spacing: 4px;
+    font-size: 40px;
+    text-align: center;
+    color: #eb1d50;
+    text-transform: uppercase;
+    position: relative;
+    margin-top: 0;
+}
+.heading-agileinfo span {
+    display: block;
+    font-size: 17px!important;
+    margin-top: 1em;
+    letter-spacing: 4px;
+    text-transform: capitalize;
+    color: #000000;
+    font-weight: 500;
+}
+.heading-agileinfo span:after {
+    content: '';
+    background: #212121;
+    height: 2px;
+    width: 70px;
+    position: absolute;
+    top: 132%;
+    right: 47%;
+}
+.categories_agile{
+    padding: 50px 0px;
+}
+.categories-top{
+    margin-top: 50px;
+} */
+
+.snip1361 img {
+    width: 100%;
+    height: 280px;
+}
+
+.coursetitle {
+    text-align: center;
+    text-decoration: solid;
+    text-decoration-color: chocolate;
+    word-wrap: break-word;
+}

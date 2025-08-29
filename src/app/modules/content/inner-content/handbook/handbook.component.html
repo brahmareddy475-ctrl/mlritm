@@ -1,0 +1,27 @@
+<div class="heading1">
+    <h1>{{pageshow}}</h1>
+  </div>
+  
+  <div class="region region-content">
+    <div id="block-system-main" class="block block-system">
+      <div class="content">
+        <div id="node-1002" class="node node-departments clearfix" about="/?q=marri-laxman-reddy/ug-programs/civil-engineering-lab-manuals"
+          typeof="sioc:Item foaf:Document">
+          <div class="content">
+            <div class="field field-name-body field-type-text-with-summary field-label-hidden">
+              <div class="field-items">
+                <div class="field-item even" property="content:encoded">
+                  <ul class="listdata">
+                    <li  *ngFor="let hand  of handbook; let i =index">
+                      <a href="{{baseApiUrl}}/{{hand.attachment_path}}"  target="_blank">{{hand.post_title}}</a>
+                    </li>
+                  </ul>
+                  <p></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>

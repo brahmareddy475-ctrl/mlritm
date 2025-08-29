@@ -1,0 +1,50 @@
+.placement-block  a:hover {
+    text-decoration: none;
+    color: #ebbe09;
+}
+
+.placement-block a{
+    width: 100%;
+    margin: 5px 0px;
+}
+.placement-block  a {
+    color: #000;
+    line-height: 27px;
+    padding: 3px 0px 3px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    width: 85%;
+    display: block;    font-family: 'Roboto-Black';
+
+}
+.carre_couleur {
+    width: 16.4%;
+}
+
+
+.alumni-interview .interview-wrapper {
+    padding: 125px 0;
+}
+.alumni-interview .interview-wrapper {
+    display: block;
+    float: left;
+}
+.lightSpeedIn {
+    -webkit-animation-name: lightSpeedIn;
+    animation-name: lightSpeedIn;
+    -webkit-animation-timing-function: ease-out;
+    animation-timing-function: ease-out;
+}
+.alumni-interview .interview-wrapper h4 {
+    font-size: 20px;
+    margin: 0;
+}
+.alumni-interview .interview-wrapper h1 {
+    font-size: 30px;
+    color: #2d2d2d;
+    margin: 20px 0;
+    letter-spacing: 1px;
+}
+.widget_sayidan_banner_widget{
+    margin-bottom: 50px;
+} 

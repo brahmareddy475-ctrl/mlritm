@@ -1,0 +1,177 @@
+<section class="news-section">
+    <div class="container">
+        <h2 style="text-align: center;color: black; line-height: 45px;font-size: 25px;margin-bottom: 30px;"> Campus Life</h2>
+        <div class="row">
+            <div class="col-md-4 col-sm-4 ">
+                <!--   <app-news></app-news> -->
+                <h2 class="events-calender"> Campus News</h2>
+                <div class="sidebar">
+              
+                <ul class="nav menu useful-links mod-list" style="font-size: 17px;">
+                    <span class="item-114"> 
+                <a href="https://www.mlritm.ac.in/marri-laxman-reddy/placement-cell">
+                    Placement Notification  </a></span><span class="item-114"> 
+                <a href="https://www.mlritm.ac.in/marri-laxman-reddy/circulars-notifications">
+                     Examination Notification </a>
+                    </span><span class="item-114"> 
+                <a href="https://www.mlritm.ac.in/marri-laxman-reddy/college-circulars">
+                    College Circulars  </a>
+                </span><span class="item-114"> 
+                <a href="https://www.mlritm.ac.in/marri-laxman-reddy/schedule-of-examinations">
+                     Examination TimeTable </a>
+                    </span><span class="item-114"> 
+                <a href="https://www.mlritm.ac.in/marri-laxman-reddy/scholarships">
+                     Scholarships Circulars</a>
+                </span>
+
+                <p class="more">
+                    <a [routerLink]="['app-news']">Read More..</a>
+                    </p>
+
+                </ul>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-4">
+                <div class="events-calender">
+                    <h2> Events Calender </h2>
+                    <ul class="campus-events-calender">
+                        
+                        <li *ngFor="let cal of arrayData | slice:0:5 ">
+                            <div class="views-field">
+                                <p style="font-size: 15px">{{cal.event_date | date:'dd'}}</p>
+                                <p>{{cal.event_date | date:'MMM ,y'}}</p>
+                            </div>
+                            <div class="field-content">
+                                <ng-container *ngIf="cal.page == 1;else next">
+                                    <!-- <a [routerLink]="['/marri-laxman-reddy/', newss.guid]">{{newss.post_title}}</a> -->
+                                    <h4><a [routerLink]="['/marri-laxman-reddy/', cal.guid]">{{cal.post_title}}</a></h4>
+                                </ng-container>
+                                <ng-template #next>
+                                    <ng-container *ngIf="cal.post_title != 'ICRAMMT – 2018'">
+                                        <ng-container *ngIf="cal.is_url === 1;else second">
+                                            <div>
+
+                                                <ng-container *ngIf="cal.taget === 1;else fifth">
+                                                    <h4><a href="{{cal.url_name}}" target="_blank">{{cal.post_title}}</a></h4>
+                                                </ng-container>
+                                                <ng-template #fifth>
+                                                    <h4><a href="{{cal.url_name}}">{{cal.post_title}}</a></h4>
+                                                </ng-template>
+                                                <!-- <p></p> -->
+                                                <ng-container *ngIf="cal.value">
+                                                    <p style="padding-left: 10px">
+                                                        {{cal.value}} Days Left
+                                                    </p>
+                                                </ng-container>
+                                            </div>
+                                        </ng-container>
+
+                                        <ng-template #second>
+
+                                            <div *ngIf="cal.attachments[0]; else pdf">
+                                                <h4><a href="{{baseApiUrl}}/{{cal.attachments[0].attachment_path}}" target="_blank">{{cal.post_title}}</a></h4>
+                                                <!-- <p></p> -->
+                                                <ng-container *ngIf="cal.value">
+                                                    <p style="padding-left: 10px">
+                                                        {{cal.value}} Days Left
+                                                    </p>
+                                                </ng-container>
+                                            </div>
+                                            <ng-template #pdf>
+                                                <h4>{{cal.post_title}}</h4>
+                                                <!-- <p>{{cal.event_date | date:'h:mm a'}}</p> -->
+                                                <ng-container *ngIf="cal.value">
+                                                    <p style="padding-left: 10px">
+                                                        {{cal.value}} Days Left
+                                                    </p>
+                                                </ng-container>
+                                            </ng-template>
+                                        </ng-template>
+                                    </ng-container>
+                                </ng-template>
+                                <ng-container *ngIf="cal.post_title == 'ICRAMMT – 2018'">
+                                    <div *ngIf="cal.attachments[0]; else pdf">
+                                        <h4><a href="https://icrammt.com/" target="_blank">{{cal.post_title}}</a></h4>
+                                        <!-- <p>{{cal.event_date | date:'h:mm a'}}</p> -->
+                                        <ng-container *ngIf="cal.value">
+                                            <p style="padding-left: 10px">
+                                                {{cal.value}} Days Left
+                                            </p>
+                                        </ng-container>
+                                    </div>
+                                </ng-container>
+                            </div>
+                        </li>
+                     
+                    </ul>
+                    <p class="more">
+                        <a [routerLink]="['campus-events-calendar']">Read More..</a>
+                    </p>
+                </div>
+            </div>
+            <!-- <div class="col-md-4 col-sm-4">
+          <h2> Events</h2>
+          <ul class="row cs-style-3">
+            <li class="col-sm-4">
+              <div class="inner">
+                <figure> <img src="/assets/images/ev2.jpg" class="img-responsive">
+                  <figcaption>
+                    <div class="cnt-block">
+                      <h3>Mlritm team examples got third prize in AICTE - ECI- ISTE Viswa karma awards 2018 and two
+                        special prizes</h3>
+                      <div class="bottom-block clearfix">
+                        <div class="date">
+                          <div class="icon"><span class="icon-calander-icon"></span></div>
+                        </div>
+                      </div>
+                    </div>
+                  </figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="col-sm-4">
+              <div class="inner">
+                <figure> <img src="/assets/images/event1.jpg" class="img-responsive">
+                  <figcaption>
+                    <div class="cnt-block">
+                      <h3>ATMOS BITS PILANI HYDERABAD</h3>
+                      <div class="bottom-block clearfix">
+                        <div class="date">
+                          <div class="icon"><span class="icon-calander-icon"></span></div>
+                         <span>26th and 27th Oct </span> 2018
+                        </div>
+  
+                      </div>
+                    </div>
+                  </figcaption>
+                </figure>
+              </div>
+            </li>
+  
+          </ul>
+          <p class="more">
+            <a [routerLink]="['campus-events-calendar']">Read More..</a>
+          </p>
+        </div> -->
+            <!-- <div class="col-md-4 col-sm-4 awards">
+                <h2> Awards / Recognitions</h2>
+
+                <img src="./assets/images/awards.jpg" alt="" class="img-responsive">
+                <p>The College has been Accredited by National Board of Accreditation (NBA), National Assessment and Accreditation Council (NAAC) with 'A' Grade and recognized by Scientific and Industrial Research Organization(SIRO). </p>
+                <p class="more">
+                    <a [routerLink]="['awards-recognition']">Read More..</a>
+                </p>
+            </div> -->
+
+            <div class="col-md-4 col-sm-4 awards">
+                <h2> B-Category Notification-Circular</h2>
+<div style="overflow:scroll; overflow: hidden; height:250px;">
+    <img src="https://mlritm.ac.in/assets/images/B_Category_Notification.jpg"  alt="" class="img-responsive">
+</div>
+                
+                <a href="https://mlritm.ac.in/assets/pdf/B-Categeory_Seats_Departmentwise.pdf" target="_blank" class="btn btn-primary" style="display: block;clear: both;margin: 10px 0px;">Notification for B-Category Seats</a>
+                <a href="https://mlritm.ac.in/assets/pdf/B_category_admission_2024_25.pdf" target="_blank" class="btn btn-warning" style="display: block;clear: both;margin: 10px 0px 0px;">Application Form</a>                 
+            </div>
+        </div>
+    </div>
+</section>

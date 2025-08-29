@@ -1,0 +1,80 @@
+.gallery-title {
+    font-size: 36px;
+    color: #FFF;
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.gallery-title:after {
+    content: "";
+    position: absolute;
+    width: 7.5%;
+    left: 46.5%;
+    height: 45px;
+    border-bottom: 1px solid #5e5e5e;
+}
+
+.filter-button {
+    font-size: 14px;
+    border: 1px solid #231078;
+    border-radius: 5px;
+    text-align: center;
+    color: #565656;
+}
+
+.filter-button:hover {
+    color: #ffffff;
+    background-color: #131021;
+}
+
+.btn-default:active .filter-button:active {
+    background: #131021;
+    color: white;
+}
+
+.port-image {
+    width: 100%;
+}
+
+.gallery_product {
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+    margin: 0px;
+    padding: 5px;
+}
+
+.gallery_product img {
+    height: 190px;
+    border-radius: 8px;
+}
+
+.gallery_product iframe {
+    height: 190px;
+}
+
+.gallery_product h4 {
+    position: absolute;
+    bottom: 0px;
+    font-size: 14px;
+    line-height: 30px;
+    padding: 10px 11px;
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    color: #FFF;
+}
+
+.Campus-gallery-bg {
+    background: #004f9edb;
+    width: 100%;
+    height: 100%;
+    padding: 50px 0px;
+}
+
+
+/* .Campus-gallery{
+
+    background: url(/assets/images/slider-bg5.jpg) no-repeat top;
+    background-attachment: fixed;
+} */

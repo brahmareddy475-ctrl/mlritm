@@ -1,0 +1,94 @@
+<!-- 
+<div style="margin-top: 35px;overflow:  hidden;width: 100%;">
+    <app-top-content></app-top-content>
+</div>
+<section>
+    <div class="container">
+        <div class="main_content">
+            <div class="row">
+                <div class="col-md-9">
+
+                    <div class="min-div" *ngIf="!loader">
+                        <img class="loader" src="./assets/images/loader.gif" style="display: block;
+                  margin: auto;">
+                    </div>
+                    <div class="heading1" *ngIf="status=='error'">
+                        <h1> {{ message }}</h1>
+                    </div>
+                    <div *ngIf="pages && loader && status=='success'">
+                        <ng-container *ngIf="pageshow == ''">
+                            <div *ngIf="loader" [innerHTML]='pages.post_content | safeHtml' (click)="getRoute($event)"></div>
+                        </ng-container>
+
+                        <app-faculity *ngIf="(pageshow == 'faculty') || (pageshow == 'Departments')" [faculty]="pages" [pageshow]="pageshow"></app-faculity>
+                        <app-handbook *ngIf="(pageshow == 'HandBook') || (pageshow == 'Lab Manuals') || (pageshow == 'Lab Equipment Detail') || (pageshow == 'Question Papers')" [handbook]="pages" [pageshow]="pageshow"></app-handbook>
+                    </div>
+
+                </div>
+                <div class="col-md-3">
+                    <div class="aside">
+                        <div class="region region-left" *ngIf="subPost?.length > 0">
+                            <div id="block-menu-menu-civil" class="block block-menu">
+                                <h2>{{subPost[0].post_title}}
+                                    <span></span>
+                                </h2>
+                                <div class="content">
+                                    <ul class="menu menupost">
+                                        <li class="first leaf active-trail" *ngFor="let post  of subPost">
+                                            <a [routerLink]="['/marri-laxman-reddy', post.guid]" [routerLinkActiveOptions]="{ exact: true }" class="active-trail" routerLinkActive="active">{{post.post_title}}</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="region region-left" *ngIf="sidemenu == true">
+                            <div id="block-menu-menu-civil" class="block block-menu">
+                                <h2>Library
+                                    <span></span>
+                                </h2>
+                                <div class="content">
+                                    <ul class="menu menupost">
+                                        <li class="first leaf active-trail" *ngFor="let post  of sidedata">
+                                            <a [routerLink]="['/marri-laxman-reddy', post.guid]" [routerLinkActiveOptions]="{ exact: true }" class="active-trail" routerLinkActive="active">{{post.post_title}}</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <app-news> </app-news>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+-->
+<section>
+    <div>
+        <!--   <app-news></app-news> -->
+
+         
+            <h2 class="events-calender"> Campus News</h2>
+            <div class="sidebar">
+          
+            <ul class="nav menu useful-links mod-list" style="font-size: 17px;">
+                <span class="item-114"> 
+            <a href="https://www.mlritm.ac.in/marri-laxman-reddy/placement-cell">
+                Placement Notification  </a></span><span class="item-114"> 
+            <a href="https://www.mlritm.ac.in/marri-laxman-reddy/circulars-notifications">
+                 Examination Notification </a>
+                </span><span class="item-114"> 
+            <a href="https://www.mlritm.ac.in/marri-laxman-reddy/college-circulars">
+                College Circulars  </a>
+            </span><span class="item-114"> 
+            <a href="https://www.mlritm.ac.in/marri-laxman-reddy/schedule-of-examinations">
+                 Examination TimeTable </a>
+                </span><span class="item-114"> 
+            <a href="https://www.mlritm.ac.in/marri-laxman-reddy/scholarships">
+                 Scholarships Circulars</a>
+            </span>
+            </ul>             
+        </div>
+    </div>
+</section>

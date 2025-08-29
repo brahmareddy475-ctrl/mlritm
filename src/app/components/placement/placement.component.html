@@ -1,0 +1,446 @@
+<!-- <section class="placement-block">
+  <div id="" class=""></div>
+  <div class="container">
+    <div class="row">
+      <h2> Campus Placements </h2>
+      <div class="col-sm-6">
+        <div class="placement">
+          <marquee Height=600px behavior="scroll" direction="up" style="    top: 0px; position:absolute"
+            onmouseover="this.stop();" onmouseout="this.start();" scrollamount="3">
+            <div *ngFor="let placement of placements">
+              <span class="field-content">
+                <a [routerLink]="['/marri-laxman-reddy/', placement.guid]">{{placement.post_title}}</a>
+              </span>
+            </div>
+          </marquee>
+        </div>
+      </div>
+      <div class="col-sm-6 set-placement">
+        <h3>Our Recruiters</h3>
+        <ul>
+          <li *ngFor="let placement of ourRecruiters">
+            <ng-container *ngIf="ourRecruiters.page == 1;else next">
+              <a [routerLink]="['/marri-laxman-reddy/', placement.guid]">{{placement.post_title}}</a>
+            </ng-container>
+            <ng-template #next>
+              {{placement.post_title}}
+            </ng-template>
+          </li> -->
+<!-- <li> INTELNET(impact your world) ( 25 )</li>
+              <li> VIRTUSA POLARIS  ( 20 )</li>
+              <li> Justdial ( 18 ) </li>
+              <li> WIPRO ( 15 ) </li>
+              <li> MPHASIS ( 15 ) </li>
+              <li> Prolifics ( 13 ) </li>
+              <li> CYIENT ( 12 )</li>
+              <li> HETERO ( 12 ) </li>
+              <li> 	L-CUBE INNOVATIVE SOFTWARE PVT LTD ( 12 ) </li>    -->
+<!-- </ul>
+        <br>
+        <a [routerLink]="['marri-laxman-reddy/students-selected-in-2017-18']">
+          <div class="new-batch" style="font-size: 19px">
+            <span>6</span>
+            <span>0</span>
+            <span>0</span>
+            <span>+</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section> -->
+<section class="placement-block">
+  <div class="overlay"></div>
+  <div class="overlay2"></div>
+  <div class="container">
+    <div class="row">
+      <h2 class="text-center"> Campus Placements <i class="new-batch"> <span>7</span> <span>0</span> <span>0</span>
+          <span>+</span> </i>
+      </h2>
+      <div class="col-sm-12">
+        <div class="placement">
+          <ul>
+            <div class="col-md-4" *ngFor="let i of itemInRowRange" style="overflow: hidden">
+              <ng-container *ngIf='placements'>
+                <li
+                  *ngFor="let placement of placements  | slice: i*(placements.length/3) : i*(placements.length/3) + (placements.length/3)">
+                  <a [routerLink]=" ['/marri-laxman-reddy/', placement.guid]">{{placement.post_title}}</a> </li>
+              </ng-container>
+              <!-- <li> <a href="/marri-laxman-reddy/nexgile-technologies-5-">NEXGILE TECHNOLOGIES</a> </li>
+              <li> <a href="/marri-laxman-reddy/tata-advanced-systems-limited-2-">TATA ADVANCED SYSTEMS LIMITED</a>
+              </li>
+              <li> <a href="/marri-laxman-reddy/capgemini-5-">CAPGEMINI</a> </li>
+              <li> <a href="/marri-laxman-reddy/entuple-technologies-23-">ENTUPLE TECHNOLOGIES</a> </li>
+              <li> <a href="/marri-laxman-reddy/eclinicalworks-2-">ECLINICALWORKS</a> </li>
+              <li> <a href="/marri-laxman-reddy/click-labs-1-">CLICK LABS</a> </li>
+              <li> <a href="/marri-laxman-reddy/byju-s-3-">BYJU'S</a> </li>
+              <li> <a href="/marri-laxman-reddy/ktree-computers-2-">KTREE COMPUTERS</a> </li>
+              <li> <a href="/marri-laxman-reddy/sankalp-semiconductors-2-">SANKALP SEMICONDUCTORS</a> </li>
+              <li> <a href="/marri-laxman-reddy/technovert-1-">TECHNOVERT</a> </li>
+              <li> <a href="/marri-laxman-reddy/canure-innovation-pvt-ltd-1-">CANURE INNOVATION PVT LTD</a> </li>
+              <li> <a href="/marri-laxman-reddy/valuemomentum-4-">VALUEMOMENTUM</a> </li>
+              <li> <a href="/marri-laxman-reddy/epam-systems-3-">EPAM SYSTEMS</a> </li>
+              <li> <a href="/marri-laxman-reddy/ibs-software-5-">IBS SOFTWARE</a> </li>
+              <li> <a href="/marri-laxman-reddy/regalix-2-">REGALIX</a> </li>
+              <li> <a href="/marri-laxman-reddy/host-analytics-1-">HOST ANALYTICS</a> </li>
+              <li> <a href="/marri-laxman-reddy/opentext-3-">OPENTEXT</a> </li>
+              <li> <a href="/marri-laxman-reddy/boeing-2-">BOEING</a> </li>
+              <li> <a href="/marri-laxman-reddy/hgs-19-">HGS</a> </li>
+
+              <li> <a href="/marri-laxman-reddy/photon-infotech-4-">PHOTON INFOTECH</a> </li>
+              <li> <a href="/marri-laxman-reddy/qualitus-pharma-solutions-2-">QUALITUS PHARMA SOLUTIONS</a> </li>
+
+              <li> <a href="/marri-laxman-reddy/saddle-point-teechnologies-2-">SADDLE POINT TEECHNOLOGIES</a> </li>
+              <li> <a href="/marri-laxman-reddy/mechknow-soft-company-1-">MECHKNOW SOFT COMPANY</a> </li>
+            </div>
+            <div class="col-md-4">
+              <li> <a href="/marri-laxman-reddy/metmox-software-solutions-pvt-ltd-1-">METMOX SOFTWARE SOLUTIONS PVT
+                  LTD</a> </li>
+              <li> <a href="/marri-laxman-reddy/CORECOGENT-4-">CORECOGENT&nbsp;TECHNO&nbsp;ENGINEERING</a> </li>
+              <li> <a href="/marri-laxman-reddy/mold-tek-technologies-ltd-8-">MOLD TEK TECHNOLOGIES LTD</a> </li>
+              <li> <a href="/marri-laxman-reddy/my-home-constructions-1-">MY HOME CONSTRUCTIONS</a> </li>
+              <li> <a href="/marri-laxman-reddy/face-focus-academy-for-caree-enhancement-3-">FACE (FOCUS ACADEMY FOR
+                  CAREE ENHANCEMENT)</a> </li>
+              <li> <a href="/marri-laxman-reddy/cranes-software-4-">CRANES SOFTWARE</a> </li>
+              <li> <a href="/marri-laxman-reddy/bpr-infra-structure-pvt-ltd-5-">BPR INFRA STRUCTURE PVT LTD</a> </li>
+              <li> <a href="/marri-laxman-reddy/global-nest-technologies-7-">GLOBAL NEST TECHNOLOGIES </a> </li>
+              <li> <a href="/marri-laxman-reddy/rvm-constructions-india-pvt-ltd-5-">RVM CONSTRUCTIONS INDIA PVT LTD</a>
+              </li>
+              <li> <a href="/marri-laxman-reddy/vision-group-off-campus-1-">VISION GROUP off campus</a> </li>
+              <li> <a href="/marri-laxman-reddy/indigo-off-campus-1-">INDIGO off campus</a> </li>
+              <li> <a href="/marri-laxman-reddy/jobco-off-campus-1-">JOBCO off campus</a> </li>
+              <li> <a href="/marri-laxman-reddy/rivigo-through-cocubes-1-">RIVIGO THROUGH COCUBES</a> </li>
+              <li> <a href="/marri-laxman-reddy/global-3d-systems-2-">GLOBAL 3D SYSTEMS</a> </li>
+              <li> <a href="/marri-laxman-reddy/l-cube-innovative-software-pvt-ltd-12-">L-CUBE INNOVATIVE SOFTWARE PVT
+                  LTD</a> </li>
+              <li> <a href="/marri-laxman-reddy/gemini-systems-pvt-ltd-4-">GEMINI SYSTEMS PVT LTD</a> </li>
+              <li> <a href="/marri-laxman-reddy/raster-engineers-pvt-ltd-3-">RASTER ENGINEERS PVT LTD</a> </li>
+              <li> <a href="/marri-laxman-reddy/v-dream-technology-communication-pvt-ltd-vivo-6-">V-DREAM TECHNOLOGY
+                  &amp; COMMUNICATION PVT LTD.(VIVO)</a> </li>
+              <li> <a href="/marri-laxman-reddy/co-cubes-1-">CO CUBES</a> </li>
+
+              <li> <a href="/marri-laxman-reddy/user-logitics-2-">USER LOGITICS</a> </li>
+              <li> <a href="/marri-laxman-reddy/impact-pvt-ltd-1-">IMPACT PVT LTD</a> </li>
+              <li> <a href="/marri-laxman-reddy/hetero-12-">HETERO</a> </li>
+            </div>
+            <div class="col-md-4">
+              <li> <a href="/marri-laxman-reddy/igs-campus-for-google-41-">IGS campus for Google</a> </li>
+              <li> <a href="/marri-laxman-reddy/rapid-robotics-8-">RAPID ROBOTICS </a> </li>
+              <li> <a href="/marri-laxman-reddy/zopper-1-">ZOPPER</a> </li>
+
+              <li> <a href="/marri-laxman-reddy/tech-gene-solutions-off-campus-1-">TECH GENE SOLUTIONS off campus</a>
+              </li>
+              <li> <a href="/marri-laxman-reddy/hgs-3-">HGS</a> </li>
+              <li> <a href="/marri-laxman-reddy/pole-to-win-7-">POLE TO WIN</a> </li>
+              <li> <a href="/marri-laxman-reddy/triangle-incorporations-11-">Triangle Incorporations</a> </li>
+              <li> <a href="/marri-laxman-reddy/multi-pliers-soluitons-7-">MULTI PLIERS SOLUITONS</a> </li>
+              <li> <a href="/marri-laxman-reddy/veda-iit-1-">VEDA IIT</a> </li>
+              <li> <a href="/marri-laxman-reddy/mwebware-software-solutions-2-">MWEBWARE SOFTWARE SOLUTIONS</a> </li>
+              <li> <a href="/marri-laxman-reddy/qh-talbros-pvt-ltd-9-">QH TALBROS Pvt. Ltd</a> </li>
+              <li> <a href="/marri-laxman-reddy/justdial-20-">Justdial</a> </li>
+              <li> <a href="/marri-laxman-reddy/maple-constructions-pvt-ltd-5-">MAPLE CONSTRUCTIONS PVT LTD</a> </li>
+              <li> <a href="/marri-laxman-reddy/cyient-13-">CYIENT</a> </li>
+              <li> <a href="/marri-laxman-reddy/tvarana-softwaresolutions-pvt-ltd-5-">TVARANA SOFTWARESOLUTIONS PVT
+                  LTD</a> </li>
+              <li> <a href="/marri-laxman-reddy/grey-campus-10-">GREY CAMPUS</a> </li>
+              <li> <a href="/marri-laxman-reddy/ncr-corporation-7-">NCR Corporation</a> </li>
+              <li> <a href="/marri-laxman-reddy/MPHASIS-17-">MPHASIS</a> </li>
+              <li> <a href="/marri-laxman-reddy/prolifics-13-">Prolifics</a> </li>
+              <li> <a href="/marri-laxman-reddy/wipro-15-">WIPRO</a> </li>
+              <li> <a href="/marri-laxman-reddy/ntt-data-14-">NTT DATA</a> </li>
+              <li> <a href="/marri-laxman-reddy/virtusa-polaris-20-">VIRTUSA POLARIS</a> </li>
+              <li> <a href="/marri-laxman-reddy/tek-systems-1-">TEK SYSTEMS</a> </li> -->
+            </div>
+            <div class="col-md-4">
+
+              <!-- <h3><strong>Testimonial</strong></h3> -->
+              <!-- <div class="seprator"></div> -->
+              <div id="testimonial" class="carousel slide" data-ride="carousel">
+                <!-- Wrapper for slides -->
+                <div
+                  style="text-align:center;font-weight:bolder;font-size:22px;padding-bottom:3px;margin-bottom:5px; width:100%; color:white; border-bottom: 1px dotted white;">
+                  Testimonials</div>
+                <div class="carousel-inner" style="min-height: 230px">
+                  <ng-container *ngFor="let test of testimonials; let i = index">
+                    <div class="item active" [ngClass]="[i === 0 ? 'active': '']">
+                      <img src="{{baseApiUrl}}/{{test.attachments[0].attachment_path}}" class="img-responsive"
+                        style="width: 80px">
+                      <h4><strong>{{test.post_title}}</strong></h4>
+                      <p id="style-4" [innerHTML]='test.post_content'>
+
+                      </p>
+                    </div>
+                  </ng-container>
+                  <div class="item">
+                    <img src="./assets/images/test5.png" class="img-responsive" style="width: 80px">
+                    <h4><strong>167Y1A04H0</strong></h4>
+                    <p id="style-4">
+                      I’ve got placed in CAPGEMINI and in TCS. I am
+                      very thankful to the Training and Placement Department of our college for helping me to get
+                      placed.
+                    </p>
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/test6.png" class="img-responsive" style="width: 80px">
+                    <h4><strong>S Varshini</strong></h4>
+                    <p id="style-4">
+
+
+                      I am M S Varshini pursuing B.Tech in Electronics and Communication Engineering at Marri Laxman
+                      Reddy Institute of Technology and Management. Our college has always believed in helping and
+                      guiding students. I appreciate the support of my college for shaping my career and getting me
+                      placed in CAPGEMINI. Our placement administration officers also guided and encouraged
+                      us at each step thereby helping me secure my placement at such a reputed company.
+
+                    </p>
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/test7.png" class="img-responsive" style="width: 80px">
+                    <h4><strong>R.K. SREYA</strong></h4>
+                    <p id="style-4">
+                      I am R.K. SREYA pursuing my B.TECH in Electronics and Communication Engineering at Marri Laxman
+                      Reddy Institute of Technology and Management. I got placed in CAPGEMINI –on campus drive. I would
+                      like to thank all the faculty and training and placement team. Regular
+                      classes had helped me improve my technical and communication skills. Your guidance and
+                      encouragement have helped me get to where I am today.
+                    </p>
+                  </div>
+
+                  <div class="item">
+                    <img src="./assets/images/test8.png" class="img-responsive" style="width: 80px">
+                    <!-- <h4><strong>R.K. SREYA</strong></h4> -->
+                    <p id="style-4">
+                      I extend my thanks towards management for helping me grow both personally and
+                      professionally.Firstly HOD-ECE(K.Naga Bhushanam Sir) You have our undying gratitude for your
+                      dedicated support towards student community, all the department faculty & TNP cell, just saying
+                      thank you will never repay your kindness.
+                    </p>
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/test9.png" class="img-responsive" style="width: 80px">
+                    <h4><strong>ADHI ARCHANA</strong></h4>
+                    <p id="style-4">
+                      I am A. Archana pursuing B.TECH in ELECTRONICS AND COMMUNICATION ENGINEERING at Marri Laxman Reddy
+                      Institue of Technology and Management. I got placed in LTI (Larsen & Toubro Infotech Ltd.) . I am
+                      thankful to our HOD and TPO for their constant support
+                      throughout the placement process. I am proud to be student of MLRITM.
+
+                    </p>
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/test10.png" class="img-responsive" style="width: 80px">
+                    <h4><strong>V Chandralekha</strong></h4>
+                    <p id="style-4">
+                      I am V Chandralekha of Electronics and Communication Engineering got placed in the company
+                      CAPGEMINI.
+                      I want to thank Marri Laxman Reddy Institute Of Technology And Management as it always believed in
+                      helping and guiding its students and it was no different during the placement season. Regular
+                      classes held at our college to help us with our aptitude and technical skills were of great help.
+                      Our placement cell officers also guided and encouraged us at each step thereby helping me secure
+                      my placement at such a reputed company.
+                      I’ll always be grateful for all the support I received.
+                    </p>
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/test11.png" class="img-responsive" style="width: 80px">
+                    <h4><strong>CAPGEMINI</strong></h4>
+                    <p id="style-4">
+                      I will be forever grateful to the management, department faculty and TNP cell for moulding me to
+                      get placed. I would like to express my deep gratitude for the initiative taken by TNP coordinators
+                      for giving us better training from good trainers.
+                    </p>
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/test8.png" class="img-responsive" style="width: 80px">
+                    <!-- <h4><strong>R.K. SREYA</strong></h4> -->
+                    <p id="style-4">
+                      I extend my thanks towards management for helping me grow both personally and
+                      professionally.Firstly HOD-ECE(K.Naga Bhushanam Sir) You have our undying gratitude for your
+                      dedicated support towards student community, all the department faculty & TNP cell, just saying
+                      thank you will never repay your kindness.
+                    </p>
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/test3.png" class="img-responsive" style="width: 80px">
+                    <h4><strong>KESHETTI SRAVANI</strong></h4>
+                    <p id="style-4">
+                      I am KESHETTI SRAVANI perusing B.TECH in computer science and engineering at MLRITM College. I got
+                      campus placement in CAPGEMINI. I am thankful to all the
+                      faculties of our college. The journey with this college is awesome; the faculty members of
+                      computer science department of MLRITM are helpful and cooperative. They always help me in my
+                      problems.
+                    </p>
+                  </div>
+                  <div class="item">
+
+                    <img src="./assets/images/test2.png" class="img-responsive" style="width: 80px">
+
+                    <h4><strong>D.HARIKA</strong></h4>
+                    <p id="style-4">
+                      I am D.HARIKA pursuing B.TECH in computer science and engineering at MLRITM,I got campus placement
+                      in VIRTUSA.
+                      I am thankful to both the faculty and the Training & Placement Department. I would like to
+                      appreciate the placement cell for the efforts they made for providing a fair and ample amount of
+                      chances to us studentsDue to the efforts made by the faculty and placement cell at MLRITM,I was
+                      able to bag a job in the first company that I applied for. The faculty members worked so hard on
+                      our overall development and conducted extra classes for us to enhance our technical and
+                      interpersonal skills. I am thankful to the CSE department.
+
+                    </p>
+
+                  </div>
+                  <div class="item">
+
+                    <img src="./assets/images/test1.jpg" class="img-responsive" style="width: 80px">
+
+
+                    <h4><strong>M.SREE DURGA</strong></h4>
+                    <p id="style-4">I am M.SREE DURGA of IV year pursuing B.TECH in Computer Science and Engineering
+                      Department. I got placed in VIRTUSA -on campus drive. Regular classes held at our college for
+                      improving our technical skills were of great
+                      help. Our placement administration officers also guided and encouraged us at each step thereby
+                      helping me secure my placement at such a reputed company
+                    </p>
+
+
+                  </div>
+
+                </div>
+                <div class="controls testimonial_control pull-right">
+                  <a class="left fa fa-chevron-left btn btn-default testimonial_btn" href="#testimonial"
+                    data-slide="prev"></a>
+
+                  <a class="right fa fa-chevron-right btn btn-default testimonial_btn" href="#testimonial"
+                    data-slide="next"></a>
+                </div>
+              </div>
+
+              <div id="testimonial1" class="carousel slide" data-ride="carousel" style="margin: 20px 0px 20px 0px">
+                <!-- Wrapper for slides -->
+                <div class="carousel-inner">
+                  <ng-container *ngFor="let package of packages; let i = index">
+                    <div class="item" [ngClass]="[i === 0 ? 'active': '']">
+                      <img src="./assets/images/package1.png" alt="" width="100%" style="height: 140px">
+                      <div class="centered">{{package.post_title}} </div>
+                    </div>
+                  </ng-container>
+                  <div class="item">
+                    <img src="./assets/images/6.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/package1.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/package2.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/package3.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                </div>
+                <div class="controls testimonial_control pull-right">
+                  <a class="left fa fa-chevron-left btn btn-default testimonial_btn" href="#testimonial1"
+                    data-slide="prev"></a>
+
+                  <a class="right fa fa-chevron-right btn btn-default testimonial_btn" href="#testimonial1"
+                    data-slide="next"></a>
+                </div>
+              </div>
+
+              <div id="testimonial2" class="carousel slide" data-ride="carousel" style="margin: 0px 0px 20px 0px">
+                <!-- Wrapper for slides -->
+                <div class="carousel-inner">
+                  <ng-container *ngFor="let placements of placementsData; let i = index">
+                    <div class="item" [ngClass]="[i === 0 ? 'active': '']">
+                      <img src="./assets/images/placementsNew.png" alt="" width="100%" style="height: 140px">
+                      <div class="top">{{placements.post_title}} </div>
+                      <div class="bottom">{{placements.event_date | date: 'dd-MM-yyyy'}}</div>
+                    </div>
+                  </ng-container>
+                  <div class="item">
+                    <img src="./assets/images/placements20-gentech.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/placements19-gentech.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement16.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement17.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+
+                  <div class="item">
+                    <img src="./assets/images/PLacement15.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+
+                  <div class="item">
+                    <img src="./assets/images/PLacement14.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement13.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement12.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement11.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement10.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement8.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement9.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement7.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement6.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement5.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement4.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement3.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement2.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement1.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                  <div class="item">
+                    <img src="./assets/images/PLacement.jpg" alt="" width="100%" style="height: 140px">
+                  </div>
+                </div>
+                <div class="controls testimonial_control pull-right">
+                  <a class="left fa fa-chevron-left btn btn-default testimonial_btn" href="#testimonial2"
+                    data-slide="prev"></a>
+
+                  <a class="right fa fa-chevron-right btn btn-default testimonial_btn" href="#testimonial2"
+                    data-slide="next"></a>
+                </div>
+              </div>
+              <!-- <div style="margin: 40px 0px 20px 0px">
+                <img src="./assets/images/6.jpg" alt="" width="100%">
+              </div>
+              <div style="margin: 0px 0px 20px 0px">
+                <img src="./assets/images/PLacement.jpg" alt="" width="100%">
+              </div> -->
+            </div>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-sm-6 set-placement">
+
+      </div>
+    </div>
+  </div>
+</section>

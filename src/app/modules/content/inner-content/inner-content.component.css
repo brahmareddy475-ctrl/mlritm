@@ -1,0 +1,11 @@
+.menupost li .active{
+    color: #8c1515;
+    text-decoration: none;
+}
+.main_content .tableclass .hovertable p{
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    text-decoration: none !important;
+    text-align: center !important;
+}

@@ -1,0 +1,7 @@
+<div *ngIf="pages">
+    <div *ngIf="pageshow == ''">
+    
+      <div *ngIf="loader" [innerHTML]='pages.post_content'></div>
+    </div>
+    <app-faculity *ngIf="pageshow == 'faculty'" [faculty]="pages"></app-faculity>
+  </div>
